@@ -1,0 +1,102 @@
+[
+  {
+    "Model": "Network Traffic",
+    "Accuracy": 1.0,
+    "Precision": 1.0,
+    "Recall": 1.0,
+    "F1": 1.0,
+    "ROC-AUC": 1.0,
+    "Test N": 20000,
+    "Classes": 2
+  },
+  {
+    "Model": "Auth Logs",
+    "Accuracy": 1.0,
+    "Precision": 1.0,
+    "Recall": 1.0,
+    "F1": 1.0,
+    "ROC-AUC": 1.0,
+    "Test N": 20000,
+    "Classes": 2
+  },
+  {
+    "Model": "Dns Logs",
+    "Accuracy": 1.0,
+    "Precision": 1.0,
+    "Recall": 1.0,
+    "F1": 1.0,
+    "ROC-AUC": 1.0,
+    "Test N": 20000,
+    "Classes": 2
+  },
+  {
+    "Model": "Email Phishing",
+    "Accuracy": 1.0,
+    "Precision": 1.0,
+    "Recall": 1.0,
+    "F1": 1.0,
+    "ROC-AUC": 1.0,
+    "Test N": 20000,
+    "Classes": 2
+  },
+  {
+    "Model": "Endpoint Logs",
+    "Accuracy": 1.0,
+    "Precision": 1.0,
+    "Recall": 1.0,
+    "F1": 1.0,
+    "ROC-AUC": 1.0,
+    "Test N": 20000,
+    "Classes": 2
+  },
+  {
+    "Model": "Firewall",
+    "Accuracy": 1.0,
+    "Precision": 1.0,
+    "Recall": 1.0,
+    "F1": 1.0,
+    "ROC-AUC": 1.0,
+    "Test N": 20000,
+    "Classes": 2
+  },
+  {
+    "Model": "Http Logs",
+    "Accuracy": 1.0,
+    "Precision": 1.0,
+    "Recall": 1.0,
+    "F1": 1.0,
+    "ROC-AUC": 1.0,
+    "Test N": 20000,
+    "Classes": 2
+  },
+  {
+    "Model": "Malware",
+    "Accuracy": 1.0,
+    "Precision": 1.0,
+    "Recall": 1.0,
+    "F1": 1.0,
+    "ROC-AUC": 1.0,
+    "Test N": 20000,
+    "Classes": 2
+  },
+  {
+    "Model": "System Logs",
+    "Accuracy": 1.0,
+    "Precision": 1.0,
+    "Recall": 1.0,
+    "F1": 1.0,
+    "ROC-AUC": 1.0,
+    "Test N": 20000,
+    "Classes": 2
+  },
+  {
+    "Model": "Threat Intel",
+    "Accuracy": 1.0,
+    "Precision": 1.0,
+    "Recall": 1.0,
+    "F1": 1.0,
+    "ROC-AUC": 1.0,
+    "Test N": 20000,
+    "Classes": 2
+  }
+]

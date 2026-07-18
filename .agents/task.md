@@ -1,0 +1,6 @@
+- [x] Create `frontend/src/pages/History.jsx` with filters and GET /threats integration
+- [x] Add History route in `frontend/src/App.jsx`
+- [x] Add History item to `frontend/src/components/layout/Sidebar.jsx`
+- [x] Run `npm run lint` and verify frontend
+- [x] Run `npm run build` and verify build
+- [x] Verify the application functions properly
