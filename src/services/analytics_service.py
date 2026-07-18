@@ -23,10 +23,15 @@ def get_summary_stats():
             "attack_types": {}
         }
 
-    now = datetime.utcnow()
-    start_of_today = datetime(now.year, now.month, now.day)
-    start_of_week = start_of_today - timedelta(days=now.weekday())
-    start_of_month = datetime(now.year, now.month, 1)
+    from datetime import timezone
+    local_now = datetime.now().astimezone()
+    local_start_of_today = datetime(local_now.year, local_now.month, local_now.day, tzinfo=local_now.tzinfo)
+    local_start_of_week = local_start_of_today - timedelta(days=local_now.weekday())
+    local_start_of_month = datetime(local_now.year, local_now.month, 1, tzinfo=local_now.tzinfo)
+
+    start_of_today = local_start_of_today.astimezone(timezone.utc).replace(tzinfo=None)
+    start_of_week = local_start_of_week.astimezone(timezone.utc).replace(tzinfo=None)
+    start_of_month = local_start_of_month.astimezone(timezone.utc).replace(tzinfo=None)
 
     # 1. Today's Threats
     today_threats = threat_collection.count_documents({
@@ -154,20 +159,36 @@ def get_attack_trends(days=7):
     if threat_collection is None:
         return []
 
-    now = datetime.utcnow()
-    start_date = datetime(now.year, now.month, now.day) - timedelta(days=days - 1)
+    from datetime import timezone
+    # Get local timezone offset (e.g. +0530 -> +05:30)
+    offset_str = datetime.now().astimezone().strftime("%z")
+    if offset_str and len(offset_str) == 5:
+        tz_offset = offset_str[:3] + ":" + offset_str[3:]
+    else:
+        tz_offset = "UTC"
+
+    local_now = datetime.now().astimezone()
+    local_start_of_today = datetime(local_now.year, local_now.month, local_now.day, tzinfo=local_now.tzinfo)
+    local_start_date = local_start_of_today - timedelta(days=days - 1)
+    
+    # Convert start date to UTC for MongoDB queries
+    start_date_utc = local_start_date.astimezone(timezone.utc).replace(tzinfo=None)
 
     pipeline = [
         {
             "$match": {
                 "prediction": "Attack",
-                "timestamp": {"$gte": start_date}
+                "timestamp": {"$gte": start_date_utc}
             }
         },
         {
             "$project": {
                 "day_str": {
-                    "$dateToString": {"format": "%Y-%m-%d", "date": "$timestamp"}
+                    "$dateToString": {
+                        "format": "%Y-%m-%d",
+                        "date": "$timestamp",
+                        "timezone": tz_offset
+                    }
                 }
             }
         },
@@ -184,7 +205,7 @@ def get_attack_trends(days=7):
 
     trends = []
     for i in range(days):
-        day_date = start_date + timedelta(days=i)
+        day_date = local_start_date + timedelta(days=i)
         day_str = day_date.strftime("%Y-%m-%d")
         day_name = day_date.strftime("%a")  # e.g., Mon, Tue
         trends.append({

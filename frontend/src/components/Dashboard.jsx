@@ -8,7 +8,7 @@ import TopIPs             from "./tables/TopIPs";
 import NetworkTraffic     from "./charts/NetworkTraffic";
 import API                from "../services/api";
 
-function Dashboard({ refreshTrigger }) {
+function Dashboard({ refreshTrigger, setActiveView }) {
   const [recommendation, setRecommendation] = useState("AI Engine checking network parameters...");
   const [loading, setLoading] = useState(true);
 
@@ -83,7 +83,7 @@ function Dashboard({ refreshTrigger }) {
 
       {/* Row 4 — Recent Alerts + Top IPs */}
       <div className="two-col">
-        <RecentAlerts refreshTrigger={refreshTrigger} />
+        <RecentAlerts refreshTrigger={refreshTrigger} onViewAll={() => setActiveView("History")} />
         <TopIPs refreshTrigger={refreshTrigger} />
       </div>
 

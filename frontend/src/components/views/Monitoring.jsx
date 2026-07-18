@@ -12,6 +12,7 @@ export default function Monitoring() {
   // Live statistics state
   const [stats, setStats] = useState({
     packets_sec: 0,
+    flows_sec: 0,
     bandwidth_kbps: 0,
     connections_count: 0,
     protocols: { TCP: 0, UDP: 0, ICMP: 0, Other: 0 },
@@ -86,6 +87,7 @@ export default function Monitoring() {
           if (data.type === "live_stats") {
             setStats({
               packets_sec: data.packets_sec || 0,
+              flows_sec: data.flows_sec || 0,
               bandwidth_kbps: data.bandwidth_kbps || 0,
               connections_count: data.connections_count || 0,
               protocols: data.protocols || { TCP: 0, UDP: 0, ICMP: 0, Other: 0 },
@@ -265,42 +267,51 @@ export default function Monitoring() {
       </div>
 
       {/* Live Statistics Cards Grid */}
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 16 }}>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(5, 1fr)", gap: 16 }}>
         <div className="card" style={{ padding: "16px 20px", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
           <div>
             <span style={{ fontSize: 10.5, color: "var(--text-muted)", fontWeight: 600, textTransform: "uppercase" }}>Packets / Sec</span>
-            <div style={{ fontSize: 24, fontWeight: 800, color: "#fff", marginTop: 4, fontFamily: "monospace" }}>
+            <div style={{ fontSize: 22, fontWeight: 800, color: "#fff", marginTop: 4, fontFamily: "monospace" }}>
               {stats.packets_sec} pps
             </div>
           </div>
-          <span style={{ fontSize: 24 }}>📈</span>
+          <span style={{ fontSize: 22 }}>📈</span>
+        </div>
+        <div className="card" style={{ padding: "16px 20px", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+          <div>
+            <span style={{ fontSize: 10.5, color: "var(--text-muted)", fontWeight: 600, textTransform: "uppercase" }}>Flows / Sec</span>
+            <div style={{ fontSize: 22, fontWeight: 800, color: "#fff", marginTop: 4, fontFamily: "monospace" }}>
+              {stats.flows_sec} fps
+            </div>
+          </div>
+          <span style={{ fontSize: 22 }}>🌊</span>
         </div>
         <div className="card" style={{ padding: "16px 20px", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
           <div>
             <span style={{ fontSize: 10.5, color: "var(--text-muted)", fontWeight: 600, textTransform: "uppercase" }}>Bandwidth</span>
-            <div style={{ fontSize: 24, fontWeight: 800, color: "#fff", marginTop: 4, fontFamily: "monospace" }}>
+            <div style={{ fontSize: 22, fontWeight: 800, color: "#fff", marginTop: 4, fontFamily: "monospace" }}>
               {stats.bandwidth_kbps} Kbps
             </div>
           </div>
-          <span style={{ fontSize: 24 }}>⚡</span>
+          <span style={{ fontSize: 22 }}>⚡</span>
         </div>
         <div className="card" style={{ padding: "16px 20px", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
           <div>
-            <span style={{ fontSize: 10.5, color: "var(--text-muted)", fontWeight: 600, textTransform: "uppercase" }}>Active Connections</span>
-            <div style={{ fontSize: 24, fontWeight: 800, color: "#fff", marginTop: 4, fontFamily: "monospace" }}>
-              {stats.connections_count} connections
+            <span style={{ fontSize: 10.5, color: "var(--text-muted)", fontWeight: 600, textTransform: "uppercase" }}>Current Connections</span>
+            <div style={{ fontSize: 22, fontWeight: 800, color: "#fff", marginTop: 4, fontFamily: "monospace" }}>
+              {stats.connections_count}
             </div>
           </div>
-          <span style={{ fontSize: 24 }}>🔗</span>
+          <span style={{ fontSize: 22 }}>🔗</span>
         </div>
         <div className="card" style={{ padding: "16px 20px", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
           <div>
             <span style={{ fontSize: 10.5, color: "var(--text-muted)", fontWeight: 600, textTransform: "uppercase" }}>Dropped Packets</span>
-            <div style={{ fontSize: 24, fontWeight: 800, color: stats.dropped_packets > 0 ? "var(--accent-red)" : "#fff", marginTop: 4, fontFamily: "monospace" }}>
+            <div style={{ fontSize: 22, fontWeight: 800, color: stats.dropped_packets > 0 ? "var(--accent-red)" : "#fff", marginTop: 4, fontFamily: "monospace" }}>
               {stats.dropped_packets}
             </div>
           </div>
-          <span style={{ fontSize: 24 }}>🗑️</span>
+          <span style={{ fontSize: 22 }}>🗑️</span>
         </div>
       </div>
 

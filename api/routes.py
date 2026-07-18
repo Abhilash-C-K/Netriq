@@ -271,7 +271,7 @@ def get_users(user: dict = admin_required):
     for u in users:
         u["_id"] = str(u["_id"])
         if "created_at" in u and u["created_at"]:
-            u["created_at"] = u["created_at"].isoformat()
+            u["created_at"] = u["created_at"].isoformat() + "Z"
     return users
 
 @router.post("/users")
@@ -329,7 +329,7 @@ def get_audit_logs(user: dict = admin_required):
     for l in logs:
         l["_id"] = str(l["_id"])
         if "timestamp" in l and l["timestamp"]:
-            l["timestamp"] = l["timestamp"].isoformat()
+            l["timestamp"] = l["timestamp"].isoformat() + "Z"
     return logs
 
 @router.get("/threats")
@@ -482,7 +482,7 @@ def response_history(user: dict = any_role_required):
     for l in logs:
         l["_id"] = str(l["_id"])
         if "time" in l and l["time"]:
-            l["time"] = l["time"].isoformat()
+            l["time"] = l["time"].isoformat() + "Z"
     return logs
 
 
@@ -507,7 +507,7 @@ def get_feedback(user: dict = any_role_required):
     for d in docs:
         d["_id"] = str(d["_id"])
         if "timestamp" in d and d["timestamp"]:
-            d["timestamp"] = d["timestamp"].isoformat()
+            d["timestamp"] = d["timestamp"].isoformat() + "Z"
     return docs
 
 @router.post("/feedback")
@@ -537,7 +537,7 @@ def get_reputation(ip: str, user: dict = any_role_required):
         return {"ip": ip, "reputation": "Unknown", "source": None}
     rep["_id"] = str(rep["_id"])
     if "last_updated" in rep and rep["last_updated"]:
-        rep["last_updated"] = rep["last_updated"].isoformat()
+        rep["last_updated"] = rep["last_updated"].isoformat() + "Z"
     return rep
 
 @router.get("/ai/performance")

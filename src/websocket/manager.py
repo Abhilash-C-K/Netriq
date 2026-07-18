@@ -63,7 +63,7 @@ class ConnectionManager:
         class DateTimeEncoder(json.JSONEncoder):
             def default(self, obj):
                 if isinstance(obj, datetime):
-                    return obj.isoformat()
+                    return obj.isoformat() + "Z"
                 return super().default(obj)
 
         payload = json.dumps(message, cls=DateTimeEncoder)

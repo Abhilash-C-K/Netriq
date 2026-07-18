@@ -17,7 +17,7 @@ def _serialize_doc(doc: dict) -> dict:
     result = {}
     for key, value in doc.items():
         if isinstance(value, datetime):
-            result[key] = value.isoformat()
+            result[key] = value.isoformat() + "Z"
         elif isinstance(value, ObjectId):
             result[key] = str(value)
         elif isinstance(value, list):

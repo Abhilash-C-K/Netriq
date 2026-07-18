@@ -10,7 +10,7 @@ const SEVERITY_BADGE = {
   None:          "badge-normal",
 };
 
-export default function RecentAlerts({ refreshTrigger }) {
+export default function RecentAlerts({ refreshTrigger, onViewAll }) {
   const [results, setResults] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError]     = useState(null);
@@ -48,7 +48,7 @@ export default function RecentAlerts({ refreshTrigger }) {
           <p className="section-title">Recent Alerts</p>
           <p className="section-sub">Live threat log · auto-refreshes every 3 seconds</p>
         </div>
-        <button className="see-all-btn">See all →</button>
+        <button className="see-all-btn" onClick={onViewAll}>See all →</button>
       </div>
 
       {loading && (

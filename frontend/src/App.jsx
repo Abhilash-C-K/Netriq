@@ -425,7 +425,7 @@ function App() {
   const renderView = () => {
     switch (currentView) {
       case "Dashboard":
-        return <Dashboard refreshTrigger={refreshTrigger} />;
+        return <Dashboard refreshTrigger={refreshTrigger} setActiveView={setActiveView} />;
       case "History":
         return <History refreshTrigger={refreshTrigger} user={user} />;
       case "Analytics":
