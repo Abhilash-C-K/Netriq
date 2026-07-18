@@ -96,7 +96,9 @@ def broadcast_threat(record: dict):
         # Schedule broadcast coroutine on the main event loop thread-safely
         asyncio.run_coroutine_threadsafe(manager.broadcast(record), loop)
     except Exception as e:
-        print(f"[ERROR] WebSocket broadcast failed: {e}")
+        from src.utils.logger import get_logger
+        logger = get_logger("src.websocket")
+        logger.error(f"WebSocket broadcast failed: {e}")
 
 
 def broadcast_incident_update(incident_id: str, event_type: str = "incident_update"):

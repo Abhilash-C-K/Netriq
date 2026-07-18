@@ -23,7 +23,9 @@ def get_adapters():
                 "ip": iface.ip
             })
     except Exception as e:
-        print(f"[WARNING] Scapy ifaces lookup failed: {e}")
+        from src.utils.logger import get_logger
+        logger = get_logger("src.live_monitor.adapter_manager")
+        logger.warning(f"Scapy ifaces lookup failed: {e}")
         
     # If list is empty, return a fallback default mock adapter
     if not adapters:

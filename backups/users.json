@@ -1,0 +1,46 @@
+[
+  {
+    "_id": {
+      "$oid": "6a4dec5fa1992928eb95b20f"
+    },
+    "username": "admin",
+    "password": "$2b$12$.cKziZb8Ku9t0YNCxd343.Ye3OCrd4eRFNse86qAIy3hEkC24QtV6",
+    "role": "Admin",
+    "created_at": {
+      "$date": "2026-07-08T06:21:18.532000"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6a4dec5fa1992928eb95b210"
+    },
+    "username": "analyst",
+    "password": "$2b$12$fckl1iPkhym8c0trVVBhmOkF1oqvyRf6hsM1LERc8AkjO1oZh4f42",
+    "role": "SOC Analyst",
+    "created_at": {
+      "$date": "2026-07-08T06:21:18.779000"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6a4dec5fa1992928eb95b211"
+    },
+    "username": "viewer",
+    "password": "$2b$12$MSCAd7befLx314exso6NbehT8dLnKGH0d/wu6uU5tY5rcC9ZU2UNa",
+    "role": "Viewer",
+    "created_at": {
+      "$date": "2026-07-08T06:21:19.058000"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6a59df707e2fc1c804fdf35d"
+    },
+    "username": "abhilashiedctly@gmail.com",
+    "password": "$2b$12$7YV8u22SPKQalc5isIy1HeVlLEuCdJ0kfs25Lqp3fW9YwLNhnC.Qe",
+    "role": "Admin",
+    "created_at": {
+      "$date": "2026-07-17T07:53:20.518000"
+    }
+  }
+]

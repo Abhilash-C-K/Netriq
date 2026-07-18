@@ -1,0 +1,107 @@
+[
+  {
+    "_id": {
+      "$oid": "6a59f8cb085d01d5c7209e93"
+    },
+    "threat_id": "None",
+    "source_ip": "185.220.101.5",
+    "ai_prediction": "Attack",
+    "confidence": 99.9,
+    "analyst_action": "Blocked",
+    "feedback": "Correct",
+    "analyst": "admin",
+    "timestamp": {
+      "$date": "2026-07-17T09:41:31.217000"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6a5af871ab35e05e961b1a16"
+    },
+    "threat_id": "6a59e0bc7fc9fce0f9103d3a",
+    "source_ip": "192.168.1.15",
+    "ai_prediction": "Attack",
+    "confidence": 52.0,
+    "analyst_action": "Under Investigation",
+    "feedback": "False Positive",
+    "analyst": "admin",
+    "timestamp": {
+      "$date": "2026-07-18T03:52:17.945000"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6a5af8e11409e60a97c58939"
+    },
+    "threat_id": "6a59dc5a09884e8aa82a8cb8",
+    "source_ip": "78.101.217.30",
+    "ai_prediction": "Attack",
+    "confidence": 100.0,
+    "analyst_action": "Under Investigation",
+    "feedback": "False Positive",
+    "analyst": "admin",
+    "timestamp": {
+      "$date": "2026-07-18T03:54:09.494000"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6a5af95b1409e60a97c58946"
+    },
+    "threat_id": "6a59dc5a09884e8aa82a8cb6",
+    "source_ip": "51.1.209.116",
+    "ai_prediction": "Attack",
+    "confidence": 100.0,
+    "analyst_action": "Under Investigation",
+    "feedback": "False Positive",
+    "analyst": "admin",
+    "timestamp": {
+      "$date": "2026-07-18T03:56:11.509000"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6a5b084b62db40404f5a05c1"
+    },
+    "threat_id": "6a5b0688e667f68b147beb99",
+    "source_ip": "78.101.217.30",
+    "ai_prediction": "Attack",
+    "confidence": 100.0,
+    "analyst_action": "Under Investigation",
+    "feedback": "False Positive",
+    "analyst": "admin",
+    "timestamp": {
+      "$date": "2026-07-18T04:59:55.813000"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6a5b087062db40404f5a05cd"
+    },
+    "threat_id": "6a5b0688e667f68b147beb98",
+    "source_ip": "51.1.209.116",
+    "ai_prediction": "Attack",
+    "confidence": 100.0,
+    "analyst_action": "Under Investigation",
+    "feedback": "False Positive",
+    "analyst": "admin",
+    "timestamp": {
+      "$date": "2026-07-18T05:00:32.954000"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6a5b089762db40404f5a05dd"
+    },
+    "threat_id": "6a5b0688e667f68b147beb97",
+    "source_ip": "82.236.127.224",
+    "ai_prediction": "Attack",
+    "confidence": 100.0,
+    "analyst_action": "Under Investigation",
+    "feedback": "False Positive",
+    "analyst": "admin",
+    "timestamp": {
+      "$date": "2026-07-18T05:01:11.509000"
+    }
+  }
+]

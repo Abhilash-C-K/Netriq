@@ -1,0 +1,920 @@
+[
+  {
+    "_id": {
+      "$oid": "6a59dc5809884e8aa82a8ca1"
+    },
+    "incident_id": "INC-2026-0001",
+    "title": "Critical HTTP Flood Attack",
+    "attack_type": "HTTP Flood",
+    "severity": "Critical",
+    "status": "Assigned",
+    "priority": "High",
+    "source_ip": "165.135.22.187",
+    "target_ip": "10.0.7.138",
+    "created_at": {
+      "$date": "2026-07-17T07:40:08.422000"
+    },
+    "updated_at": {
+      "$date": "2026-07-17T09:08:46.205000"
+    },
+    "assigned_to": "analyst",
+    "resolved_at": null,
+    "resolution_reason": null,
+    "comments": [],
+    "timeline": [
+      {
+        "timestamp": {
+          "$date": "2026-07-17T07:40:08.423000"
+        },
+        "title": "AI detected attack",
+        "description": "AI Engine detected HTTP Flood threat with max risk score 100.0."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-17T07:40:08.423000"
+        },
+        "title": "Incident created",
+        "description": "Incident INC-2026-0001 automatically generated with 1 threat logs."
+      },
+      {
+        "title": "Status updated: Assigned",
+        "description": "Incident status transitioned to Assigned because assignee was set to analyst.",
+        "timestamp": {
+          "$date": "2026-07-17T07:40:53.079000"
+        }
+      },
+      {
+        "title": "Assigned to analyst",
+        "description": "Incident assigned to operator analyst.",
+        "timestamp": {
+          "$date": "2026-07-17T07:40:53.079000"
+        }
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-17T07:41:01.540000"
+        },
+        "title": "Blocked IP",
+        "description": "Operator admin performed action: Blocked on IP 165.135.22.187 (Reason: Simulated blocking.)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-17T09:08:46.205000"
+        },
+        "title": "Blocked IP",
+        "description": "IP address 165.135.22.187 blocked by Admin (Reason: Simulated Sprint 18 blocking.) under Simulation mode."
+      }
+    ],
+    "threat_count": 1,
+    "risk_score": 100.0
+  },
+  {
+    "_id": {
+      "$oid": "6a59dc5909884e8aa82a8ca9"
+    },
+    "incident_id": "INC-2026-0002",
+    "title": "Critical SMTP Spam Attack",
+    "attack_type": "SMTP Spam",
+    "severity": "Critical",
+    "status": "Open",
+    "priority": "High",
+    "source_ip": "108.239.128.249",
+    "target_ip": "10.0.8.221",
+    "created_at": {
+      "$date": "2026-07-17T07:40:09.177000"
+    },
+    "updated_at": {
+      "$date": "2026-07-17T07:40:09.177000"
+    },
+    "assigned_to": null,
+    "resolved_at": null,
+    "resolution_reason": null,
+    "comments": [],
+    "timeline": [
+      {
+        "timestamp": {
+          "$date": "2026-07-17T07:40:09.177000"
+        },
+        "title": "AI detected attack",
+        "description": "AI Engine detected SMTP Spam threat with max risk score 100.0."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-17T07:40:09.177000"
+        },
+        "title": "Incident created",
+        "description": "Incident INC-2026-0002 automatically generated with 1 threat logs."
+      }
+    ],
+    "threat_count": 1,
+    "risk_score": 100.0
+  },
+  {
+    "_id": {
+      "$oid": "6a59dc5909884e8aa82a8cb1"
+    },
+    "incident_id": "INC-2026-0003",
+    "title": "Critical SYN Flood Attack",
+    "attack_type": "SYN Flood",
+    "severity": "Critical",
+    "status": "Open",
+    "priority": "High",
+    "source_ip": "95.36.121.72",
+    "target_ip": "10.0.10.125",
+    "created_at": {
+      "$date": "2026-07-17T07:40:09.964000"
+    },
+    "updated_at": {
+      "$date": "2026-07-17T07:40:09.964000"
+    },
+    "assigned_to": null,
+    "resolved_at": null,
+    "resolution_reason": null,
+    "comments": [],
+    "timeline": [
+      {
+        "timestamp": {
+          "$date": "2026-07-17T07:40:09.964000"
+        },
+        "title": "AI detected attack",
+        "description": "AI Engine detected SYN Flood threat with max risk score 100.0."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-17T07:40:09.964000"
+        },
+        "title": "Incident created",
+        "description": "Incident INC-2026-0003 automatically generated with 1 threat logs."
+      }
+    ],
+    "threat_count": 1,
+    "risk_score": 100.0
+  },
+  {
+    "_id": {
+      "$oid": "6a59dc5a09884e8aa82a8cb5"
+    },
+    "incident_id": "INC-2026-0004",
+    "title": "Critical Telnet Scan Attack",
+    "attack_type": "Telnet Scan",
+    "severity": "Critical",
+    "status": "Investigating",
+    "priority": "High",
+    "source_ip": "82.236.127.224",
+    "target_ip": "10.0.1.114",
+    "created_at": {
+      "$date": "2026-07-17T07:40:10.475000"
+    },
+    "updated_at": {
+      "$date": "2026-07-17T07:40:10.475000"
+    },
+    "assigned_to": "admin",
+    "resolved_at": null,
+    "resolution_reason": null,
+    "comments": [],
+    "timeline": [
+      {
+        "timestamp": {
+          "$date": "2026-07-17T07:40:10.475000"
+        },
+        "title": "AI detected attack",
+        "description": "AI Engine detected Telnet Scan threat with max risk score 100.0."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-17T07:40:10.475000"
+        },
+        "title": "Incident created",
+        "description": "Incident INC-2026-0004 automatically generated with 1 threat logs."
+      }
+    ],
+    "threat_count": 1,
+    "risk_score": 100.0
+  },
+  {
+    "_id": {
+      "$oid": "6a59dc5a09884e8aa82a8cb7"
+    },
+    "incident_id": "INC-2026-0005",
+    "title": "Critical Port Scan Attack",
+    "attack_type": "Port Scan",
+    "severity": "Critical",
+    "status": "Investigating",
+    "priority": "High",
+    "source_ip": "51.1.209.116",
+    "target_ip": "10.0.9.121",
+    "created_at": {
+      "$date": "2026-07-17T07:40:10.806000"
+    },
+    "updated_at": {
+      "$date": "2026-07-18T03:56:11.405000"
+    },
+    "assigned_to": "admin",
+    "resolved_at": null,
+    "resolution_reason": null,
+    "comments": [],
+    "timeline": [
+      {
+        "timestamp": {
+          "$date": "2026-07-17T07:40:10.806000"
+        },
+        "title": "AI detected attack",
+        "description": "AI Engine detected Port Scan threat with max risk score 100.0."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-17T07:40:10.806000"
+        },
+        "title": "Incident created",
+        "description": "Incident INC-2026-0005 automatically generated with 1 threat logs."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T03:56:11.405000"
+        },
+        "title": "Action: Under Investigation",
+        "description": "Operator admin performed action: Under Investigation on IP 51.1.209.116 (Reason: Stabilization test investigate)."
+      }
+    ],
+    "threat_count": 1,
+    "risk_score": 100.0
+  },
+  {
+    "_id": {
+      "$oid": "6a59dc5b09884e8aa82a8cb9"
+    },
+    "incident_id": "INC-2026-0006",
+    "title": "Critical Brute Force Attack",
+    "attack_type": "Brute Force",
+    "severity": "Critical",
+    "status": "Investigating",
+    "priority": "High",
+    "source_ip": "78.101.217.30",
+    "target_ip": "10.0.8.58",
+    "created_at": {
+      "$date": "2026-07-17T07:40:11.129000"
+    },
+    "updated_at": {
+      "$date": "2026-07-18T03:54:09.427000"
+    },
+    "assigned_to": "admin",
+    "resolved_at": null,
+    "resolution_reason": null,
+    "comments": [],
+    "timeline": [
+      {
+        "timestamp": {
+          "$date": "2026-07-17T07:40:11.129000"
+        },
+        "title": "AI detected attack",
+        "description": "AI Engine detected Brute Force threat with max risk score 100.0."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-17T07:40:11.129000"
+        },
+        "title": "Incident created",
+        "description": "Incident INC-2026-0006 automatically generated with 1 threat logs."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T03:54:09.427000"
+        },
+        "title": "Action: Under Investigation",
+        "description": "Operator admin performed action: Under Investigation on IP 78.101.217.30 (Reason: Stabilization test investigate)."
+      }
+    ],
+    "threat_count": 1,
+    "risk_score": 100.0
+  },
+  {
+    "_id": {
+      "$oid": "6a59e0bc7fc9fce0f9103d39"
+    },
+    "incident_id": "INC-2026-0007",
+    "title": "Critical HTTP Flood Attack",
+    "attack_type": "HTTP Flood",
+    "severity": "Critical",
+    "status": "Open",
+    "priority": "High",
+    "source_ip": "165.135.22.187",
+    "target_ip": "10.0.7.138",
+    "created_at": {
+      "$date": "2026-07-17T07:58:52.305000"
+    },
+    "updated_at": {
+      "$date": "2026-07-17T09:08:46.247000"
+    },
+    "assigned_to": null,
+    "resolved_at": null,
+    "resolution_reason": null,
+    "comments": [],
+    "timeline": [
+      {
+        "timestamp": {
+          "$date": "2026-07-17T07:58:52.305000"
+        },
+        "title": "AI detected attack",
+        "description": "AI Engine detected HTTP Flood threat with max risk score 99.85."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-17T07:58:52.305000"
+        },
+        "title": "Incident created",
+        "description": "Incident INC-2026-0007 automatically generated with 1 threat logs."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-17T09:08:46.247000"
+        },
+        "title": "Blocked IP",
+        "description": "IP address 165.135.22.187 blocked by Admin (Reason: Simulated Sprint 18 blocking.) under Simulation mode."
+      }
+    ],
+    "threat_count": 1,
+    "risk_score": 99.85
+  },
+  {
+    "_id": {
+      "$oid": "6a5af86fab35e05e961b1a0d"
+    },
+    "incident_id": "INC-2026-0008",
+    "title": "Stabilization Test Incident",
+    "attack_type": "DDoS",
+    "severity": "High",
+    "status": "Open",
+    "priority": "High",
+    "source_ip": "10.0.0.99",
+    "target_ip": "192.168.1.1",
+    "created_at": {
+      "$date": "2026-07-18T03:52:15.910000"
+    },
+    "updated_at": {
+      "$date": "2026-07-18T03:52:15.910000"
+    },
+    "assigned_to": null,
+    "resolved_at": null,
+    "resolution_reason": null,
+    "comments": [],
+    "timeline": [
+      {
+        "timestamp": {
+          "$date": "2026-07-18T03:52:15.910000"
+        },
+        "title": "AI detected attack",
+        "description": "AI Engine detected DDoS threat."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T03:52:15.910000"
+        },
+        "title": "Incident created",
+        "description": "Incident INC-2026-0008 automatically generated."
+      }
+    ],
+    "threat_count": 0,
+    "risk_score": 50.0
+  },
+  {
+    "_id": {
+      "$oid": "6a5b066ae667f68b147beacc"
+    },
+    "incident_id": "INC-2026-0009",
+    "title": "Critical SMTP Spam Attack",
+    "attack_type": "SMTP Spam",
+    "severity": "Critical",
+    "status": "Open",
+    "priority": "High",
+    "source_ip": "108.239.128.249",
+    "target_ip": "10.0.8.221",
+    "created_at": {
+      "$date": "2026-07-18T04:51:54.350000"
+    },
+    "updated_at": {
+      "$date": "2026-07-18T04:52:23.136000"
+    },
+    "assigned_to": null,
+    "resolved_at": null,
+    "resolution_reason": null,
+    "comments": [],
+    "timeline": [
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:51:54.350000"
+        },
+        "title": "AI detected attack",
+        "description": "AI Engine detected SMTP Spam threat with max risk score 100.0."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:51:54.350000"
+        },
+        "title": "Incident created",
+        "description": "Incident INC-2026-0009 automatically generated with 1 threat logs."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:51:57.642000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 108.239.128.249 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:00.698000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 108.239.128.249 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:03.762000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 108.239.128.249 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:07.302000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 108.239.128.249 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:10.584000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 108.239.128.249 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:13.950000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 108.239.128.249 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:17"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 108.239.128.249 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:20.096000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 108.239.128.249 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:23.136000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 108.239.128.249 (Severity: Critical, Risk: 100.0)."
+      }
+    ],
+    "threat_count": 10,
+    "risk_score": 100.0
+  },
+  {
+    "_id": {
+      "$oid": "6a5b066be667f68b147bead4"
+    },
+    "incident_id": "INC-2026-0010",
+    "title": "Critical SYN Flood Attack",
+    "attack_type": "SYN Flood",
+    "severity": "Critical",
+    "status": "Open",
+    "priority": "High",
+    "source_ip": "95.36.121.72",
+    "target_ip": "10.0.10.125",
+    "created_at": {
+      "$date": "2026-07-18T04:51:55.265000"
+    },
+    "updated_at": {
+      "$date": "2026-07-18T04:52:24.032000"
+    },
+    "assigned_to": null,
+    "resolved_at": null,
+    "resolution_reason": null,
+    "comments": [],
+    "timeline": [
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:51:55.265000"
+        },
+        "title": "AI detected attack",
+        "description": "AI Engine detected SYN Flood threat with max risk score 100.0."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:51:55.265000"
+        },
+        "title": "Incident created",
+        "description": "Incident INC-2026-0010 automatically generated with 1 threat logs."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:51:58.521000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 95.36.121.72 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:01.576000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 95.36.121.72 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:04.652000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 95.36.121.72 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:08.315000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 95.36.121.72 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:11.481000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 95.36.121.72 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:14.841000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 95.36.121.72 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:17.889000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 95.36.121.72 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:20.977000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 95.36.121.72 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:24.032000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 95.36.121.72 (Severity: Critical, Risk: 100.0)."
+      }
+    ],
+    "threat_count": 10,
+    "risk_score": 100.0
+  },
+  {
+    "_id": {
+      "$oid": "6a5b066be667f68b147bead8"
+    },
+    "incident_id": "INC-2026-0011",
+    "title": "Critical Telnet Scan Attack",
+    "attack_type": "Telnet Scan",
+    "severity": "Critical",
+    "status": "Investigating",
+    "priority": "High",
+    "source_ip": "82.236.127.224",
+    "target_ip": "10.0.1.114",
+    "created_at": {
+      "$date": "2026-07-18T04:51:55.751000"
+    },
+    "updated_at": {
+      "$date": "2026-07-18T05:01:11.430000"
+    },
+    "assigned_to": "admin",
+    "resolved_at": null,
+    "resolution_reason": null,
+    "comments": [],
+    "timeline": [
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:51:55.751000"
+        },
+        "title": "AI detected attack",
+        "description": "AI Engine detected Telnet Scan threat with max risk score 100.0."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:51:55.751000"
+        },
+        "title": "Incident created",
+        "description": "Incident INC-2026-0011 automatically generated with 1 threat logs."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:51:58.969000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 82.236.127.224 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:02.022000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 82.236.127.224 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:05.100000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 82.236.127.224 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:08.767000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 82.236.127.224 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:11.926000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 82.236.127.224 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:15.288000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 82.236.127.224 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:18.369000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 82.236.127.224 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:21.418000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 82.236.127.224 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:24.474000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 82.236.127.224 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T05:01:11.430000"
+        },
+        "title": "Action: Under Investigation",
+        "description": "Operator admin performed action: Under Investigation on IP 82.236.127.224 (Reason: Stabilization test investigate)."
+      }
+    ],
+    "threat_count": 10,
+    "risk_score": 100.0
+  },
+  {
+    "_id": {
+      "$oid": "6a5b066ce667f68b147beada"
+    },
+    "incident_id": "INC-2026-0012",
+    "title": "Critical Port Scan Attack",
+    "attack_type": "Port Scan",
+    "severity": "Critical",
+    "status": "Investigating",
+    "priority": "High",
+    "source_ip": "51.1.209.116",
+    "target_ip": "10.0.9.121",
+    "created_at": {
+      "$date": "2026-07-18T04:51:56.018000"
+    },
+    "updated_at": {
+      "$date": "2026-07-18T05:00:32.874000"
+    },
+    "assigned_to": "admin",
+    "resolved_at": null,
+    "resolution_reason": null,
+    "comments": [],
+    "timeline": [
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:51:56.018000"
+        },
+        "title": "AI detected attack",
+        "description": "AI Engine detected Port Scan threat with max risk score 100.0."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:51:56.018000"
+        },
+        "title": "Incident created",
+        "description": "Incident INC-2026-0012 automatically generated with 1 threat logs."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:51:59.194000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 51.1.209.116 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:02.241000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 51.1.209.116 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:05.322000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 51.1.209.116 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:09.006000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 51.1.209.116 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:12.146000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 51.1.209.116 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:15.511000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 51.1.209.116 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:18.589000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 51.1.209.116 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:21.637000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 51.1.209.116 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:24.695000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 51.1.209.116 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T05:00:32.873000"
+        },
+        "title": "Action: Under Investigation",
+        "description": "Operator admin performed action: Under Investigation on IP 51.1.209.116 (Reason: Stabilization test investigate)."
+      }
+    ],
+    "threat_count": 10,
+    "risk_score": 100.0
+  },
+  {
+    "_id": {
+      "$oid": "6a5b066ce667f68b147beadc"
+    },
+    "incident_id": "INC-2026-0013",
+    "title": "Critical Brute Force Attack",
+    "attack_type": "Brute Force",
+    "severity": "Critical",
+    "status": "Investigating",
+    "priority": "High",
+    "source_ip": "78.101.217.30",
+    "target_ip": "10.0.8.58",
+    "created_at": {
+      "$date": "2026-07-18T04:51:56.282000"
+    },
+    "updated_at": {
+      "$date": "2026-07-18T04:59:55.717000"
+    },
+    "assigned_to": "admin",
+    "resolved_at": null,
+    "resolution_reason": null,
+    "comments": [],
+    "timeline": [
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:51:56.282000"
+        },
+        "title": "AI detected attack",
+        "description": "AI Engine detected Brute Force threat with max risk score 100.0."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:51:56.282000"
+        },
+        "title": "Incident created",
+        "description": "Incident INC-2026-0013 automatically generated with 1 threat logs."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:51:59.420000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 78.101.217.30 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:02.461000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 78.101.217.30 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:05.565000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 78.101.217.30 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:09.229000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 78.101.217.30 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:12.365000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 78.101.217.30 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:15.735000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 78.101.217.30 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:18.810000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 78.101.217.30 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:21.861000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 78.101.217.30 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:52:24.927000"
+        },
+        "title": "Threat associated",
+        "description": "Linked threat log from attacker 78.101.217.30 (Severity: Critical, Risk: 100.0)."
+      },
+      {
+        "timestamp": {
+          "$date": "2026-07-18T04:59:55.717000"
+        },
+        "title": "Action: Under Investigation",
+        "description": "Operator admin performed action: Under Investigation on IP 78.101.217.30 (Reason: Stabilization test investigate)."
+      }
+    ],
+    "threat_count": 10,
+    "risk_score": 100.0
+  }
+]

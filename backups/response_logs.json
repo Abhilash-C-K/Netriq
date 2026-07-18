@@ -1,0 +1,698 @@
+[
+  {
+    "_id": {
+      "$oid": "6a59f11ee7e747996cf3b865"
+    },
+    "action": "Block",
+    "ip": "165.135.22.187",
+    "performed_by": "Admin",
+    "time": {
+      "$date": "2026-07-17T09:08:46.032000"
+    },
+    "details": "Blocked IP via Windows Firewall in Simulation mode. Reason: Simulated Sprint 18 blocking.."
+  },
+  {
+    "_id": {
+      "$oid": "6a5af870ab35e05e961b1a0f"
+    },
+    "action": "Block",
+    "ip": "10.99.99.99",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T03:52:16.561000"
+    },
+    "details": "Blocked IP via Windows Firewall in Simulation mode. Reason: Stabilization test block."
+  },
+  {
+    "_id": {
+      "$oid": "6a5af870ab35e05e961b1a10"
+    },
+    "action": "Unblock",
+    "ip": "10.99.99.99",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T03:52:16.881000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5af871ab35e05e961b1a12"
+    },
+    "action": "Quarantine",
+    "ip": "10.99.99.99",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T03:52:17.199000"
+    },
+    "details": "Quarantined and isolated IP via Windows Firewall in Simulation mode. Reason: Stabilization test quarantine."
+  },
+  {
+    "_id": {
+      "$oid": "6a5af871ab35e05e961b1a14"
+    },
+    "action": "Whitelist",
+    "ip": "10.100.100.100",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T03:52:17.459000"
+    },
+    "details": "Whitelisted IP address. Reason: Trusted internal."
+  },
+  {
+    "_id": {
+      "$oid": "6a5af8e01409e60a97c58936"
+    },
+    "action": "Block",
+    "ip": "10.99.99.99",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T03:54:08.572000"
+    },
+    "details": "Blocked IP via Windows Firewall in Simulation mode. Reason: Stabilization test block."
+  },
+  {
+    "_id": {
+      "$oid": "6a5af8e01409e60a97c58937"
+    },
+    "action": "Unblock",
+    "ip": "10.99.99.99",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T03:54:08.856000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5af9571409e60a97c5893b"
+    },
+    "action": "Unblock",
+    "ip": "10.99.99.99",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T03:56:07.052000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5af9571409e60a97c5893d"
+    },
+    "action": "Block",
+    "ip": "10.99.99.99",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T03:56:07.309000"
+    },
+    "details": "Blocked IP via Windows Firewall in Simulation mode. Reason: Stabilization test block."
+  },
+  {
+    "_id": {
+      "$oid": "6a5af9571409e60a97c5893e"
+    },
+    "action": "Unblock",
+    "ip": "10.99.99.99",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T03:56:07.770000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5af9571409e60a97c5893f"
+    },
+    "action": "Unblock",
+    "ip": "10.99.99.99",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T03:56:07.963000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5af9581409e60a97c58940"
+    },
+    "action": "Unblock",
+    "ip": "10.88.88.88",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T03:56:08.743000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5af9591409e60a97c58942"
+    },
+    "action": "Quarantine",
+    "ip": "10.88.88.88",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T03:56:09.259000"
+    },
+    "details": "Quarantined and isolated IP via Windows Firewall in Simulation mode. Reason: Stabilization test quarantine."
+  },
+  {
+    "_id": {
+      "$oid": "6a5af95a1409e60a97c58944"
+    },
+    "action": "Whitelist",
+    "ip": "10.100.100.200",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T03:56:10.264000"
+    },
+    "details": "Whitelisted IP address. Reason: Trusted internal."
+  },
+  {
+    "_id": {
+      "$oid": "6a5af95d1409e60a97c58947"
+    },
+    "action": "Unblock",
+    "ip": "10.77.77.77",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T03:56:13.266000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5af95d1409e60a97c58949"
+    },
+    "action": "Block",
+    "ip": "10.77.77.77",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T03:56:13.577000"
+    },
+    "details": "Blocked IP via Windows Firewall in Simulation mode. Reason: WS broadcast test."
+  },
+  {
+    "_id": {
+      "$oid": "6a5afd47557a77b37a6f060b"
+    },
+    "action": "Unblock",
+    "ip": "10.222.222.222",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T04:12:55.984000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5afd48557a77b37a6f060d"
+    },
+    "action": "Block",
+    "ip": "10.222.222.222",
+    "performed_by": "analyst",
+    "time": {
+      "$date": "2026-07-18T04:12:56.272000"
+    },
+    "details": "Blocked IP via Windows Firewall in Simulation mode. Reason: System Validation Block."
+  },
+  {
+    "_id": {
+      "$oid": "6a5afd48557a77b37a6f060f"
+    },
+    "action": "Quarantine",
+    "ip": "10.222.222.222",
+    "performed_by": "analyst",
+    "time": {
+      "$date": "2026-07-18T04:12:56.545000"
+    },
+    "details": "Quarantined and isolated IP via Windows Firewall in Simulation mode. Reason: System Validation Quarantine."
+  },
+  {
+    "_id": {
+      "$oid": "6a5afd48557a77b37a6f0611"
+    },
+    "action": "Whitelist",
+    "ip": "10.222.222.222",
+    "performed_by": "analyst",
+    "time": {
+      "$date": "2026-07-18T04:12:56.874000"
+    },
+    "details": "Whitelisted IP address. Reason: System Validation Whitelist."
+  },
+  {
+    "_id": {
+      "$oid": "6a5afd49557a77b37a6f0612"
+    },
+    "action": "Unblock",
+    "ip": "10.222.222.222",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T04:12:57.288000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5afd4b557a77b37a6f0614"
+    },
+    "action": "Block",
+    "ip": "10.10.10.10",
+    "performed_by": "analyst",
+    "time": {
+      "$date": "2026-07-18T04:12:59.377000"
+    },
+    "details": "Blocked IP via Windows Firewall in Simulation mode. Reason: Analyst operational block."
+  },
+  {
+    "_id": {
+      "$oid": "6a5afd4b557a77b37a6f0615"
+    },
+    "action": "Unblock",
+    "ip": "10.10.10.10",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T04:12:59.671000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5afd7c557a77b37a6f0616"
+    },
+    "action": "Unblock",
+    "ip": "10.222.222.222",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T04:13:48.090000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5afd7c557a77b37a6f0617"
+    },
+    "action": "Unblock",
+    "ip": "10.222.222.222",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T04:13:48.635000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5afd7e557a77b37a6f0619"
+    },
+    "action": "Block",
+    "ip": "10.10.10.10",
+    "performed_by": "analyst",
+    "time": {
+      "$date": "2026-07-18T04:13:50.426000"
+    },
+    "details": "Blocked IP via Windows Firewall in Simulation mode. Reason: Analyst operational block."
+  },
+  {
+    "_id": {
+      "$oid": "6a5afd7e557a77b37a6f061a"
+    },
+    "action": "Unblock",
+    "ip": "10.10.10.10",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T04:13:50.692000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5afd9c557a77b37a6f061c"
+    },
+    "action": "Block",
+    "ip": "10.222.222.222",
+    "performed_by": "analyst",
+    "time": {
+      "$date": "2026-07-18T04:14:20.904000"
+    },
+    "details": "Blocked IP via Windows Firewall in Simulation mode. Reason: System Validation Block."
+  },
+  {
+    "_id": {
+      "$oid": "6a5afd9d557a77b37a6f061e"
+    },
+    "action": "Quarantine",
+    "ip": "10.222.222.222",
+    "performed_by": "analyst",
+    "time": {
+      "$date": "2026-07-18T04:14:21.189000"
+    },
+    "details": "Quarantined and isolated IP via Windows Firewall in Simulation mode. Reason: System Validation Quarantine."
+  },
+  {
+    "_id": {
+      "$oid": "6a5afd9d557a77b37a6f0620"
+    },
+    "action": "Whitelist",
+    "ip": "10.222.222.222",
+    "performed_by": "analyst",
+    "time": {
+      "$date": "2026-07-18T04:14:21.446000"
+    },
+    "details": "Whitelisted IP address. Reason: System Validation Whitelist."
+  },
+  {
+    "_id": {
+      "$oid": "6a5afd9f557a77b37a6f0622"
+    },
+    "action": "Block",
+    "ip": "10.10.10.10",
+    "performed_by": "analyst",
+    "time": {
+      "$date": "2026-07-18T04:14:23.192000"
+    },
+    "details": "Blocked IP via Windows Firewall in Simulation mode. Reason: Analyst operational block."
+  },
+  {
+    "_id": {
+      "$oid": "6a5afd9f557a77b37a6f0623"
+    },
+    "action": "Unblock",
+    "ip": "10.10.10.10",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T04:14:23.470000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5afe8c557a77b37a6f0624"
+    },
+    "action": "Unblock",
+    "ip": "10.155.155.155",
+    "performed_by": "analyst",
+    "time": {
+      "$date": "2026-07-18T04:18:20.044000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5afe8c557a77b37a6f0626"
+    },
+    "action": "Block",
+    "ip": "10.155.155.155",
+    "performed_by": "analyst",
+    "time": {
+      "$date": "2026-07-18T04:18:20.660000"
+    },
+    "details": "Blocked IP via Windows Firewall in Simulation mode. Reason: WS Broadcast Test Trigger."
+  },
+  {
+    "_id": {
+      "$oid": "6a5afe90557a77b37a6f0627"
+    },
+    "action": "Unblock",
+    "ip": "10.155.155.155",
+    "performed_by": "analyst",
+    "time": {
+      "$date": "2026-07-18T04:18:24.061000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5b084962db40404f5a05ba"
+    },
+    "action": "Unblock",
+    "ip": "10.99.99.99",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T04:59:53.835000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5b084a62db40404f5a05bc"
+    },
+    "action": "Block",
+    "ip": "10.99.99.99",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T04:59:54.155000"
+    },
+    "details": "Blocked IP via Windows Firewall in Simulation mode. Reason: Stabilization test block."
+  },
+  {
+    "_id": {
+      "$oid": "6a5b084a62db40404f5a05bd"
+    },
+    "action": "Unblock",
+    "ip": "10.99.99.99",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T04:59:54.508000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5b084a62db40404f5a05be"
+    },
+    "action": "Unblock",
+    "ip": "10.99.99.99",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T04:59:54.737000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5b084b62db40404f5a05bf"
+    },
+    "action": "Unblock",
+    "ip": "10.88.88.88",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T04:59:55.031000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5b084c62db40404f5a05c2"
+    },
+    "action": "Unblock",
+    "ip": "10.77.77.77",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T04:59:56.947000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5b084d62db40404f5a05c4"
+    },
+    "action": "Block",
+    "ip": "10.77.77.77",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T04:59:57.258000"
+    },
+    "details": "Blocked IP via Windows Firewall in Simulation mode. Reason: WS broadcast test."
+  },
+  {
+    "_id": {
+      "$oid": "6a5b086e62db40404f5a05c6"
+    },
+    "action": "Unblock",
+    "ip": "10.99.99.99",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T05:00:30.996000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5b086f62db40404f5a05c8"
+    },
+    "action": "Block",
+    "ip": "10.99.99.99",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T05:00:31.306000"
+    },
+    "details": "Blocked IP via Windows Firewall in Simulation mode. Reason: Stabilization test block."
+  },
+  {
+    "_id": {
+      "$oid": "6a5b086f62db40404f5a05c9"
+    },
+    "action": "Unblock",
+    "ip": "10.99.99.99",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T05:00:31.681000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5b086f62db40404f5a05ca"
+    },
+    "action": "Unblock",
+    "ip": "10.99.99.99",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T05:00:31.913000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5b087062db40404f5a05cb"
+    },
+    "action": "Unblock",
+    "ip": "10.88.88.88",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T05:00:32.210000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5b087162db40404f5a05ce"
+    },
+    "action": "Unblock",
+    "ip": "10.77.77.77",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T05:00:33.931000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5b087262db40404f5a05d0"
+    },
+    "action": "Block",
+    "ip": "10.77.77.77",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T05:00:34.239000"
+    },
+    "details": "Blocked IP via Windows Firewall in Simulation mode. Reason: WS broadcast test."
+  },
+  {
+    "_id": {
+      "$oid": "6a5b089562db40404f5a05d2"
+    },
+    "action": "Unblock",
+    "ip": "10.99.99.99",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T05:01:09.084000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5b089562db40404f5a05d4"
+    },
+    "action": "Block",
+    "ip": "10.99.99.99",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T05:01:09.470000"
+    },
+    "details": "Blocked IP via Windows Firewall in Simulation mode. Reason: Stabilization test block."
+  },
+  {
+    "_id": {
+      "$oid": "6a5b089562db40404f5a05d5"
+    },
+    "action": "Unblock",
+    "ip": "10.99.99.99",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T05:01:09.828000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5b089662db40404f5a05d6"
+    },
+    "action": "Unblock",
+    "ip": "10.99.99.99",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T05:01:10.047000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5b089662db40404f5a05d7"
+    },
+    "action": "Unblock",
+    "ip": "10.88.88.88",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T05:01:10.327000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5b089662db40404f5a05d9"
+    },
+    "action": "Quarantine",
+    "ip": "10.88.88.88",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T05:01:10.636000"
+    },
+    "details": "Quarantined and isolated IP via Windows Firewall in Simulation mode. Reason: Stabilization test quarantine."
+  },
+  {
+    "_id": {
+      "$oid": "6a5b089662db40404f5a05db"
+    },
+    "action": "Whitelist",
+    "ip": "10.100.100.200",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T05:01:10.894000"
+    },
+    "details": "Whitelisted IP address. Reason: Trusted internal."
+  },
+  {
+    "_id": {
+      "$oid": "6a5b089862db40404f5a05de"
+    },
+    "action": "Unblock",
+    "ip": "10.77.77.77",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T05:01:12.468000"
+    },
+    "details": "Unblocked IP. Firewall rule deleted in Simulation mode."
+  },
+  {
+    "_id": {
+      "$oid": "6a5b089862db40404f5a05e0"
+    },
+    "action": "Block",
+    "ip": "10.77.77.77",
+    "performed_by": "admin",
+    "time": {
+      "$date": "2026-07-18T05:01:12.837000"
+    },
+    "details": "Blocked IP via Windows Firewall in Simulation mode. Reason: WS broadcast test."
+  }
+]

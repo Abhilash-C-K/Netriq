@@ -1,0 +1,40 @@
+[
+  {
+    "_id": {
+      "$oid": "6a59dca7d2b93fe095b979da"
+    },
+    "ip": "165.135.22.187",
+    "active": true,
+    "blocked_at": {
+      "$date": "2026-07-17T07:41:01.341000"
+    },
+    "blocked_by": "admin",
+    "reason": "Simulated blocking."
+  },
+  {
+    "_id": {
+      "$oid": "6a59f11de7e747996cf3b864"
+    },
+    "ip": "165.135.22.187",
+    "blocked_by": "Admin",
+    "blocked_at": {
+      "$date": "2026-07-17T09:08:45.976000"
+    },
+    "reason": "Simulated Sprint 18 blocking.",
+    "status": "Active",
+    "mode": "Simulation"
+  },
+  {
+    "_id": {
+      "$oid": "6a5b089862db40404f5a05df"
+    },
+    "ip": "10.77.77.77",
+    "blocked_by": "admin",
+    "blocked_at": {
+      "$date": "2026-07-18T05:01:12.796000"
+    },
+    "reason": "WS broadcast test",
+    "status": "Active",
+    "mode": "Simulation"
+  }
+]

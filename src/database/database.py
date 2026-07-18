@@ -10,6 +10,10 @@ from datetime import datetime
 from src.config import MONGO_URI, MONGO_DB_NAME
 
 
+from src.utils.logger import get_logger
+
+logger = get_logger("src.database")
+
 def seed_ip_reputation(database):
     """Pre-seed known malicious IPs into the ip_reputation collection."""
     if database is None:
@@ -22,7 +26,7 @@ def seed_ip_reputation(database):
             {"ip": "198.51.100.42",  "reputation": "Malicious", "source": "SSH Brute Force Blacklist",    "last_updated": datetime.utcnow()},
         ]
         reputation_col.insert_many(seeds)
-        print("[SEEDS] Pre-seeded 3 Threat Intelligence IP Reputations.")
+        logger.info("Pre-seeded 3 Threat Intelligence IP Reputations.")
 
 
 if not MONGO_URI:
@@ -31,10 +35,10 @@ if not MONGO_URI:
 try:
     client = MongoClient(MONGO_URI, serverSelectionTimeoutMS=5000)
     client.admin.command("ping")
-    print("[OK] MongoDB Connected Successfully!")
+    logger.info("MongoDB Connected Successfully!")
 
 except (ConnectionFailure, ServerSelectionTimeoutError) as e:
-    print(f"[ERROR] MongoDB Connection Failed: {e}")
+    logger.error(f"MongoDB Connection Failed: {e}")
     client = None
 
 
@@ -60,6 +64,29 @@ if client is not None:
 
     # Seed threat intelligence reputation feeds
     seed_ip_reputation(db)
+
+    # Create Database Indexes for High-Performance Queries
+    try:
+        # threat_logs indexes
+        threat_collection.create_index([("source_ip", 1)])
+        threat_collection.create_index([("timestamp", -1)])
+        threat_collection.create_index([("prediction", 1)])
+        threat_collection.create_index([("severity", 1)])
+        threat_collection.create_index([("incident_id", 1)])
+        
+        # incidents indexes
+        incident_collection.create_index([("incident_id", 1)], unique=True)
+        incident_collection.create_index([("created_at", -1)])
+        incident_collection.create_index([("status", 1)])
+        incident_collection.create_index([("severity", 1)])
+        
+        # response-related indexes
+        blocked_ips_collection.create_index([("ip", 1)])
+        whitelist_ips_collection.create_index([("ip", 1)])
+        
+        logger.info("MongoDB indexes initialized successfully!")
+    except Exception as e:
+        logger.warning(f"Database indexing initialization failed: {e}")
 
 else:
     db = None

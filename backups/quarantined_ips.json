@@ -1,0 +1,13 @@
+[
+  {
+    "_id": {
+      "$oid": "6a5b089662db40404f5a05d8"
+    },
+    "ip": "10.88.88.88",
+    "quarantined_by": "admin",
+    "quarantined_at": {
+      "$date": "2026-07-18T05:01:10.596000"
+    },
+    "reason": "Stabilization test quarantine"
+  }
+]

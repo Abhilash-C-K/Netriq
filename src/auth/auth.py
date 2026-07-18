@@ -17,11 +17,14 @@ def seed_users(db):
     if db is None:
         return
 
+    from src.utils.logger import get_logger
+    logger = get_logger("src.auth")
+
     user_collection = db["users"]
     
     # If the collection doesn't exist or is empty, seed default accounts
     if user_collection.count_documents({}) == 0:
-        print("[SEED] Seeding default database users...")
+        logger.info("Seeding default database users...")
         
         users = [
             {
@@ -45,7 +48,7 @@ def seed_users(db):
         ]
         
         user_collection.insert_many(users)
-        print("[SEED] Successfully seeded 3 default accounts!")
+        logger.info("Successfully seeded 3 default accounts!")
 
     # Check and dynamically insert the user's email if not already present
     if user_collection.find_one({"username": "abhilashiedctly@gmail.com"}) is None:
@@ -55,4 +58,4 @@ def seed_users(db):
             "role": "Admin",
             "created_at": datetime.utcnow()
         })
-        print("[SEED] Successfully seeded user email abhilashiedctly@gmail.com as Admin!")
+        logger.info("Successfully seeded user email abhilashiedctly@gmail.com as Admin!")

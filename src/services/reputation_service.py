@@ -15,5 +15,7 @@ def check_ip_reputation(ip: str) -> dict:
         doc = db["ip_reputation"].find_one({"ip": ip})
         return doc
     except Exception as e:
-        print(f"[WARNING] IP reputation query failed: {e}")
+        from src.utils.logger import get_logger
+        logger = get_logger("src.services.reputation_service")
+        logger.warning(f"IP reputation query failed: {e}")
         return None

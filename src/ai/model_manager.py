@@ -36,10 +36,9 @@ class ModelManager:
 
         bundle = joblib.load(model_path)
 
-        print("=" * 50)
-        print("Model Loaded Successfully")
-        print("=" * 50)
-        print(f"Model : {model_name}")
+        from src.utils.logger import get_logger
+        logger = get_logger("src.ai.model_manager")
+        logger.info(f"Model Loaded Successfully: {model_name}")
 
         return bundle
     

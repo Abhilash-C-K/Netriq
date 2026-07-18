@@ -30,7 +30,9 @@ class PacketSniffer:
         self.running = False
 
     def _run(self):
-        print(f"[MONITOR] Starting packet capture on interface {self.interface_name}...")
+        from src.utils.logger import get_logger
+        logger = get_logger("src.live_monitor.packet_capture")
+        logger.info(f"Starting packet capture on interface {self.interface_name}...")
 
         def packet_handler(pkt):
             if not self.running:
@@ -44,8 +46,8 @@ class PacketSniffer:
             # Sniff using Scapy
             sniff(iface=self.interface_name, prn=packet_handler, store=0, stop_filter=lambda x: not self.running)
         except Exception as e:
-            print(f"[WARNING] Live sniff failed on interface '{self.interface_name}': {e}.")
-            print("[MONITOR] Falling back to simulated network traffic generator.")
+            logger.warning(f"Live sniff failed on interface '{self.interface_name}': {e}.")
+            logger.info("Falling back to simulated network traffic generator.")
             self.simulated = True
 
             # Attack configuration
@@ -81,4 +83,4 @@ class PacketSniffer:
                 except Exception:
                     pass
 
-            print("[MONITOR] Stopped simulated network traffic thread.")
+            logger.info("Stopped simulated network traffic thread.")

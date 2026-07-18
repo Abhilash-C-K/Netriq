@@ -9,12 +9,17 @@ sys.path.insert(0, ".")
 from src.database.database import threat_collection
 
 
+from src.utils.logger import get_logger
+
+logger = get_logger("src.utils.deduplicate")
+
+
 def deduplicate():
     if threat_collection is None:
-        print("[ERROR] MongoDB connection is offline.")
+        logger.error("MongoDB connection is offline.")
         return
 
-    print("[DEDUPLICATE] Scanning for duplicate threat logs...")
+    logger.info("Scanning for duplicate threat logs...")
     
     # Aggregation pipeline to group documents by key threat fields
     pipeline = [
@@ -44,7 +49,7 @@ def deduplicate():
     ]
 
     duplicates = list(threat_collection.aggregate(pipeline))
-    print(f"[DEDUPLICATE] Found {len(duplicates)} unique groups containing duplicate records.")
+    logger.info(f"Found {len(duplicates)} unique groups containing duplicate records.")
 
     ids_to_delete = []
     for group in duplicates:
@@ -53,11 +58,11 @@ def deduplicate():
         ids_to_delete.extend(doc_ids[1:])
 
     if ids_to_delete:
-        print(f"[DEDUPLICATE] Deleting {len(ids_to_delete)} duplicate documents from MongoDB...")
+        logger.info(f"Deleting {len(ids_to_delete)} duplicate documents from MongoDB...")
         res = threat_collection.delete_many({"_id": {"$in": ids_to_delete}})
-        print(f"[DEDUPLICATE] Successfully deleted {res.deleted_count} duplicate records!")
+        logger.info(f"Successfully deleted {res.deleted_count} duplicate records!")
     else:
-        print("[DEDUPLICATE] No duplicate documents found. Database is clean!")
+        logger.info("No duplicate documents found. Database is clean!")
 
 
 if __name__ == "__main__":

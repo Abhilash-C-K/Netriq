@@ -76,7 +76,9 @@ class LiveMonitorService:
         self.stats_thread = threading.Thread(target=self._stats_loop, daemon=True)
         self.stats_thread.start()
 
-        print(f"[MONITOR] Live network monitoring started on: {interface_name}")
+        from src.utils.logger import get_logger
+        logger = get_logger("src.live_monitor.monitor_service")
+        logger.info(f"Live network monitoring started on: {interface_name}")
 
     def stop(self):
         if not self.running:
@@ -91,7 +93,9 @@ class LiveMonitorService:
         if self.stats_thread:
             self.stats_thread.join(timeout=1.0)
 
-        print("[MONITOR] Live network monitoring stopped.")
+        from src.utils.logger import get_logger
+        logger = get_logger("src.live_monitor.monitor_service")
+        logger.info("Live network monitoring stopped.")
 
     def _process_loop(self):
         batch = []
@@ -121,15 +125,20 @@ class LiveMonitorService:
             except queue.Empty:
                 pass
             except Exception as e:
-                print(f"[ERROR] Queue extraction processing error: {e}")
+                from src.utils.logger import get_logger
+                logger = get_logger("src.live_monitor.monitor_service")
+                logger.error(f"Queue extraction processing error: {e}")
 
             # Predict in batches if size reached or elapsed timeout exceeded
+            # (e.g. for real-time predictions speed benchmarking)
             now = time.time()
             if batch and (len(batch) >= 10 or (now - last_prediction_time) >= 0.5):
                 try:
                     self.predictor.predict_batch(batch)
                 except Exception as e:
-                    print(f"[ERROR] Live batch prediction fail: {e}")
+                    from src.utils.logger import get_logger
+                    logger = get_logger("src.live_monitor.monitor_service")
+                    logger.error(f"Live batch prediction fail: {e}")
                 batch = []
                 last_prediction_time = now
 

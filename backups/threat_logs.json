@@ -1,0 +1,505 @@
+[
+  {
+    "_id": {
+      "$oid": "6a5b0686e667f68b147beb86"
+    },
+    "timestamp": {
+      "$date": "2026-07-18T04:52:22.166000"
+    },
+    "original_timestamp": "2026-06-25 10:00:04",
+    "source_ip": "165.135.22.187",
+    "destination_ip": "10.0.7.138",
+    "protocol": "TCP",
+    "source_port": "9204",
+    "destination_port": "445",
+    "attack_type": "HTTP Flood",
+    "prediction": "Attack",
+    "confidence": 99.9,
+    "risk_score": 99.9,
+    "severity": "High",
+    "action": "Block",
+    "decision": "BLOCK",
+    "response": "Source IP blacklisted in Threat Intelligence: HTTP Flood Threat Intel Feed.",
+    "status": "Open"
+  },
+  {
+    "_id": {
+      "$oid": "6a5b0686e667f68b147beb87"
+    },
+    "timestamp": {
+      "$date": "2026-07-18T04:52:22.351000"
+    },
+    "original_timestamp": "2026-06-25 10:00:05",
+    "source_ip": "192.168.35.12",
+    "destination_ip": "10.0.10.59",
+    "protocol": "UDP",
+    "source_port": "51687",
+    "destination_port": "80",
+    "attack_type": "",
+    "prediction": "Normal",
+    "confidence": 100.0,
+    "risk_score": 0.0,
+    "severity": "None",
+    "action": "Allow",
+    "decision": "ALLOW",
+    "response": "Traffic is safe.",
+    "status": "Safe"
+  },
+  {
+    "_id": {
+      "$oid": "6a5b0686e667f68b147beb89"
+    },
+    "timestamp": {
+      "$date": "2026-07-18T04:52:22.574000"
+    },
+    "original_timestamp": "2026-06-25 10:00:07",
+    "source_ip": "192.168.236.98",
+    "destination_ip": "10.0.4.254",
+    "protocol": "TCP",
+    "source_port": "61670",
+    "destination_port": "53",
+    "attack_type": "",
+    "prediction": "Normal",
+    "confidence": 100.0,
+    "risk_score": 0.0,
+    "severity": "None",
+    "action": "Allow",
+    "decision": "ALLOW",
+    "response": "Traffic is safe.",
+    "status": "Safe"
+  },
+  {
+    "_id": {
+      "$oid": "6a5b0686e667f68b147beb8c"
+    },
+    "timestamp": {
+      "$date": "2026-07-18T04:52:22.912000"
+    },
+    "original_timestamp": "2026-06-25 10:00:10",
+    "source_ip": "192.168.252.24",
+    "destination_ip": "10.0.0.221",
+    "protocol": "UDP",
+    "source_port": "8209",
+    "destination_port": "25",
+    "attack_type": "",
+    "prediction": "Normal",
+    "confidence": 100.0,
+    "risk_score": 0.0,
+    "severity": "None",
+    "action": "Allow",
+    "decision": "ALLOW",
+    "response": "Traffic is safe.",
+    "status": "Safe"
+  },
+  {
+    "_id": {
+      "$oid": "6a5b0687e667f68b147beb8d"
+    },
+    "timestamp": {
+      "$date": "2026-07-18T04:52:23.020000"
+    },
+    "original_timestamp": "2026-06-25 10:00:11",
+    "source_ip": "108.239.128.249",
+    "destination_ip": "10.0.8.221",
+    "protocol": "TCP",
+    "source_port": "62787",
+    "destination_port": "22",
+    "attack_type": "SMTP Spam",
+    "prediction": "Attack",
+    "confidence": 100.0,
+    "risk_score": 100.0,
+    "severity": "Critical",
+    "action": "Block Immediately",
+    "decision": "QUARANTINE",
+    "response": "Immediately isolate the device.",
+    "status": "Open",
+    "incident_id": "INC-2026-0009"
+  },
+  {
+    "_id": {
+      "$oid": "6a5b0687e667f68b147beb91"
+    },
+    "timestamp": {
+      "$date": "2026-07-18T04:52:23.591000"
+    },
+    "original_timestamp": "2026-06-25 10:00:15",
+    "source_ip": "192.168.64.33",
+    "destination_ip": "10.0.10.122",
+    "protocol": "TCP",
+    "source_port": "63076",
+    "destination_port": "25",
+    "attack_type": "",
+    "prediction": "Normal",
+    "confidence": 100.0,
+    "risk_score": 0.0,
+    "severity": "None",
+    "action": "Allow",
+    "decision": "ALLOW",
+    "response": "Traffic is safe.",
+    "status": "Safe"
+  },
+  {
+    "_id": {
+      "$oid": "6a5b0687e667f68b147beb94"
+    },
+    "timestamp": {
+      "$date": "2026-07-18T04:52:23.921000"
+    },
+    "original_timestamp": "2026-06-25 10:00:18",
+    "source_ip": "95.36.121.72",
+    "destination_ip": "10.0.10.125",
+    "protocol": "TCP",
+    "source_port": "15064",
+    "destination_port": "25",
+    "attack_type": "SYN Flood",
+    "prediction": "Attack",
+    "confidence": 100.0,
+    "risk_score": 100.0,
+    "severity": "Critical",
+    "action": "Block Immediately",
+    "decision": "QUARANTINE",
+    "response": "Immediately isolate the device.",
+    "status": "Open",
+    "incident_id": "INC-2026-0010"
+  },
+  {
+    "_id": {
+      "$oid": "6a5b0688e667f68b147beb95"
+    },
+    "timestamp": {
+      "$date": "2026-07-18T04:52:24.142000"
+    },
+    "original_timestamp": "2026-06-25 10:00:19",
+    "source_ip": "192.168.208.49",
+    "destination_ip": "10.0.1.25",
+    "protocol": "TCP",
+    "source_port": "44211",
+    "destination_port": "445",
+    "attack_type": "",
+    "prediction": "Normal",
+    "confidence": 100.0,
+    "risk_score": 0.0,
+    "severity": "None",
+    "action": "Allow",
+    "decision": "ALLOW",
+    "response": "Traffic is safe.",
+    "status": "Safe"
+  },
+  {
+    "_id": {
+      "$oid": "6a5b0688e667f68b147beb96"
+    },
+    "timestamp": {
+      "$date": "2026-07-18T04:52:24.254000"
+    },
+    "original_timestamp": "2026-06-25 10:00:20",
+    "source_ip": "192.168.50.16",
+    "destination_ip": "10.0.6.187",
+    "protocol": "UDP",
+    "source_port": "23260",
+    "destination_port": "23",
+    "attack_type": "",
+    "prediction": "Normal",
+    "confidence": 100.0,
+    "risk_score": 0.0,
+    "severity": "None",
+    "action": "Allow",
+    "decision": "ALLOW",
+    "response": "Traffic is safe.",
+    "status": "Safe"
+  },
+  {
+    "_id": {
+      "$oid": "6a5b0688e667f68b147beb97"
+    },
+    "timestamp": {
+      "$date": "2026-07-18T04:52:24.362000"
+    },
+    "original_timestamp": "2026-06-25 10:00:21",
+    "source_ip": "82.236.127.224",
+    "destination_ip": "10.0.1.114",
+    "protocol": "TCP",
+    "source_port": "53978",
+    "destination_port": "23",
+    "attack_type": "Telnet Scan",
+    "prediction": "Attack",
+    "confidence": 100.0,
+    "risk_score": 100.0,
+    "severity": "Critical",
+    "action": "Block Immediately",
+    "decision": "QUARANTINE",
+    "response": "Immediately isolate the device.",
+    "status": "Under Investigation",
+    "incident_id": "INC-2026-0011",
+    "handled_at": {
+      "$date": "2026-07-18T05:01:11.335000"
+    },
+    "handled_by": "admin",
+    "reason": "Stabilization test investigate"
+  },
+  {
+    "_id": {
+      "$oid": "6a5b0688e667f68b147beb98"
+    },
+    "timestamp": {
+      "$date": "2026-07-18T04:52:24.585000"
+    },
+    "original_timestamp": "2026-06-25 10:01:13",
+    "source_ip": "51.1.209.116",
+    "destination_ip": "10.0.9.121",
+    "protocol": "TCP",
+    "source_port": "20111",
+    "destination_port": "22",
+    "attack_type": "Port Scan",
+    "prediction": "Attack",
+    "confidence": 100.0,
+    "risk_score": 100.0,
+    "severity": "Critical",
+    "action": "Block Immediately",
+    "decision": "QUARANTINE",
+    "response": "Immediately isolate the device.",
+    "status": "Under Investigation",
+    "incident_id": "INC-2026-0012",
+    "handled_at": {
+      "$date": "2026-07-18T05:00:32.782000"
+    },
+    "handled_by": "admin",
+    "reason": "Stabilization test investigate"
+  },
+  {
+    "_id": {
+      "$oid": "6a5b0688e667f68b147beb99"
+    },
+    "timestamp": {
+      "$date": "2026-07-18T04:52:24.808000"
+    },
+    "original_timestamp": "2026-06-25 10:01:14",
+    "source_ip": "78.101.217.30",
+    "destination_ip": "10.0.8.58",
+    "protocol": "TCP",
+    "source_port": "43467",
+    "destination_port": "25",
+    "attack_type": "Brute Force",
+    "prediction": "Attack",
+    "confidence": 100.0,
+    "risk_score": 100.0,
+    "severity": "Critical",
+    "action": "Block Immediately",
+    "decision": "QUARANTINE",
+    "response": "Immediately isolate the device.",
+    "status": "Under Investigation",
+    "incident_id": "INC-2026-0013",
+    "handled_at": {
+      "$date": "2026-07-18T04:59:55.622000"
+    },
+    "handled_by": "admin",
+    "reason": "Stabilization test investigate"
+  },
+  {
+    "_id": {
+      "$oid": "6a5b084562db40404f5a05b0"
+    },
+    "timestamp": {
+      "$date": "2026-07-18T04:59:49.899000"
+    },
+    "original_timestamp": "2026-06-25 10:00:06",
+    "source_ip": "192.168.186.42",
+    "destination_ip": "10.0.5.91",
+    "protocol": "TCP",
+    "source_port": "14754",
+    "destination_port": "80",
+    "attack_type": "",
+    "prediction": "Normal",
+    "confidence": 100.0,
+    "risk_score": 0.0,
+    "severity": "None",
+    "action": "Allow",
+    "decision": "ALLOW",
+    "response": "Traffic is safe.",
+    "status": "Safe"
+  },
+  {
+    "_id": {
+      "$oid": "6a5b084662db40404f5a05b1"
+    },
+    "timestamp": {
+      "$date": "2026-07-18T04:59:50.091000"
+    },
+    "original_timestamp": "2026-06-25 10:00:08",
+    "source_ip": "192.168.161.103",
+    "destination_ip": "10.0.4.17",
+    "protocol": "TCP",
+    "source_port": "14850",
+    "destination_port": "443",
+    "attack_type": "",
+    "prediction": "Normal",
+    "confidence": 100.0,
+    "risk_score": 0.0,
+    "severity": "None",
+    "action": "Allow",
+    "decision": "ALLOW",
+    "response": "Traffic is safe.",
+    "status": "Safe"
+  },
+  {
+    "_id": {
+      "$oid": "6a5b084662db40404f5a05b2"
+    },
+    "timestamp": {
+      "$date": "2026-07-18T04:59:50.205000"
+    },
+    "original_timestamp": "2026-06-25 10:00:09",
+    "source_ip": "192.168.135.36",
+    "destination_ip": "10.0.3.191",
+    "protocol": "UDP",
+    "source_port": "37813",
+    "destination_port": "80",
+    "attack_type": "",
+    "prediction": "Normal",
+    "confidence": 100.0,
+    "risk_score": 0.0,
+    "severity": "None",
+    "action": "Allow",
+    "decision": "ALLOW",
+    "response": "Traffic is safe.",
+    "status": "Safe"
+  },
+  {
+    "_id": {
+      "$oid": "6a5b084662db40404f5a05b3"
+    },
+    "timestamp": {
+      "$date": "2026-07-18T04:59:50.464000"
+    },
+    "original_timestamp": "2026-06-25 10:00:12",
+    "source_ip": "192.168.150.112",
+    "destination_ip": "10.0.2.117",
+    "protocol": "UDP",
+    "source_port": "1236",
+    "destination_port": "80",
+    "attack_type": "",
+    "prediction": "Normal",
+    "confidence": 100.0,
+    "risk_score": 0.0,
+    "severity": "None",
+    "action": "Allow",
+    "decision": "ALLOW",
+    "response": "Traffic is safe.",
+    "status": "Safe"
+  },
+  {
+    "_id": {
+      "$oid": "6a5b084662db40404f5a05b4"
+    },
+    "timestamp": {
+      "$date": "2026-07-18T04:59:50.579000"
+    },
+    "original_timestamp": "2026-06-25 10:00:13",
+    "source_ip": "192.168.101.40",
+    "destination_ip": "10.0.5.196",
+    "protocol": "TCP",
+    "source_port": "11611",
+    "destination_port": "22",
+    "attack_type": "",
+    "prediction": "Normal",
+    "confidence": 100.0,
+    "risk_score": 0.0,
+    "severity": "None",
+    "action": "Allow",
+    "decision": "ALLOW",
+    "response": "Traffic is safe.",
+    "status": "Safe"
+  },
+  {
+    "_id": {
+      "$oid": "6a5b084662db40404f5a05b5"
+    },
+    "timestamp": {
+      "$date": "2026-07-18T04:59:50.695000"
+    },
+    "original_timestamp": "2026-06-25 10:00:14",
+    "source_ip": "192.168.157.62",
+    "destination_ip": "10.0.0.62",
+    "protocol": "TCP",
+    "source_port": "58565",
+    "destination_port": "23",
+    "attack_type": "",
+    "prediction": "Normal",
+    "confidence": 100.0,
+    "risk_score": 0.0,
+    "severity": "None",
+    "action": "Allow",
+    "decision": "ALLOW",
+    "response": "Traffic is safe.",
+    "status": "Safe"
+  },
+  {
+    "_id": {
+      "$oid": "6a5b084662db40404f5a05b6"
+    },
+    "timestamp": {
+      "$date": "2026-07-18T04:59:50.889000"
+    },
+    "original_timestamp": "2026-06-25 10:00:16",
+    "source_ip": "192.168.159.103",
+    "destination_ip": "10.0.10.167",
+    "protocol": "UDP",
+    "source_port": "25496",
+    "destination_port": "3389",
+    "attack_type": "",
+    "prediction": "Normal",
+    "confidence": 100.0,
+    "risk_score": 0.0,
+    "severity": "None",
+    "action": "Allow",
+    "decision": "ALLOW",
+    "response": "Traffic is safe.",
+    "status": "Safe"
+  },
+  {
+    "_id": {
+      "$oid": "6a5b084762db40404f5a05b7"
+    },
+    "timestamp": {
+      "$date": "2026-07-18T04:59:51.006000"
+    },
+    "original_timestamp": "2026-06-25 10:00:17",
+    "source_ip": "192.168.10.151",
+    "destination_ip": "10.0.8.59",
+    "protocol": "TCP",
+    "source_port": "39588",
+    "destination_port": "53",
+    "attack_type": "",
+    "prediction": "Normal",
+    "confidence": 100.0,
+    "risk_score": 0.0,
+    "severity": "None",
+    "action": "Allow",
+    "decision": "ALLOW",
+    "response": "Traffic is safe.",
+    "status": "Safe"
+  },
+  {
+    "_id": {
+      "$oid": "6a5b084762db40404f5a05b8"
+    },
+    "timestamp": {
+      "$date": "2026-07-18T04:59:51.562000"
+    },
+    "original_timestamp": "2026-06-25 10:01:35",
+    "source_ip": "192.168.153.164",
+    "destination_ip": "10.0.6.177",
+    "protocol": "TCP",
+    "source_port": "17414",
+    "destination_port": "3389",
+    "attack_type": "Normal",
+    "prediction": "Normal",
+    "confidence": 100.0,
+    "risk_score": 0.0,
+    "severity": "None",
+    "action": "Allow",
+    "decision": "ALLOW",
+    "response": "Traffic is safe.",
+    "status": "Safe"
+  }
+]

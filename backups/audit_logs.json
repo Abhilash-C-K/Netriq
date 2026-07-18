@@ -1,0 +1,90 @@
+[
+  {
+    "_id": {
+      "$oid": "6a59dc8dc2e66abde71233c8"
+    },
+    "user": "admin",
+    "action": "Marked threat as Blocked",
+    "target": "165.135.22.187",
+    "timestamp": {
+      "$date": "2026-07-17T07:41:01.579000"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6a59dd989b4d7641ad7630b5"
+    },
+    "user": "admin",
+    "action": "Deleted User",
+    "target": "abhilashiedctly@gmail.com",
+    "timestamp": {
+      "$date": "2026-07-17T07:45:28.799000"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6a5af871ab35e05e961b1a15"
+    },
+    "user": "admin",
+    "action": "Marked threat as Under Investigation",
+    "target": "192.168.1.15",
+    "timestamp": {
+      "$date": "2026-07-18T03:52:17.907000"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6a5af8e11409e60a97c58938"
+    },
+    "user": "admin",
+    "action": "Marked threat as Under Investigation",
+    "target": "78.101.217.30",
+    "timestamp": {
+      "$date": "2026-07-18T03:54:09.461000"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6a5af95b1409e60a97c58945"
+    },
+    "user": "admin",
+    "action": "Marked threat as Under Investigation",
+    "target": "51.1.209.116",
+    "timestamp": {
+      "$date": "2026-07-18T03:56:11.476000"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6a5b084b62db40404f5a05c0"
+    },
+    "user": "admin",
+    "action": "Marked threat as Under Investigation",
+    "target": "78.101.217.30",
+    "timestamp": {
+      "$date": "2026-07-18T04:59:55.771000"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6a5b087062db40404f5a05cc"
+    },
+    "user": "admin",
+    "action": "Marked threat as Under Investigation",
+    "target": "51.1.209.116",
+    "timestamp": {
+      "$date": "2026-07-18T05:00:32.915000"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6a5b089762db40404f5a05dc"
+    },
+    "user": "admin",
+    "action": "Marked threat as Under Investigation",
+    "target": "82.236.127.224",
+    "timestamp": {
+      "$date": "2026-07-18T05:01:11.470000"
+    }
+  }
+]

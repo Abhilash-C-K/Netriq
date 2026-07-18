@@ -1,0 +1,24 @@
+[
+  {
+    "_id": {
+      "$oid": "6a5af871ab35e05e961b1a13"
+    },
+    "ip": "10.100.100.100",
+    "approved_by": "admin",
+    "approved_at": {
+      "$date": "2026-07-18T03:52:17.399000"
+    },
+    "reason": "Trusted internal"
+  },
+  {
+    "_id": {
+      "$oid": "6a5b089662db40404f5a05da"
+    },
+    "ip": "10.100.100.200",
+    "approved_by": "admin",
+    "approved_at": {
+      "$date": "2026-07-18T05:01:10.854000"
+    },
+    "reason": "Trusted internal"
+  }
+]

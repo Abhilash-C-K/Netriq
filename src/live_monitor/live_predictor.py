@@ -32,7 +32,9 @@ class LivePredictor:
             components = manager.get_components(bundle)
             self.predictor = Predictor(components)
         except Exception as e:
-            print(f"[ERROR] LivePredictor failed loading model components: {e}")
+            from src.utils.logger import get_logger
+            logger = get_logger("src.live_monitor.live_predictor")
+            logger.error(f"LivePredictor failed loading model components: {e}")
 
     def predict_batch(self, features_list):
         """
@@ -117,11 +119,13 @@ class LivePredictor:
         """
         Orchestrate automated firewall blocking rules.
         """
+        from src.utils.logger import get_logger
+        logger = get_logger("src.live_monitor.live_predictor")
         try:
             rule_name = f"NETRIQ Block {ip}"
             cmd = f'netsh advfirewall firewall add rule name="{rule_name}" dir=in action=block remoteip={ip}'
             subprocess.run(cmd, shell=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-            print(f"[SOAR] Automatically blocked attacker IP {ip} via Windows Firewall.")
+            logger.info(f"Automatically blocked attacker IP {ip} via Windows Firewall.")
             QUARANTINED_IPS.add(ip)
         except Exception as e:
-            print(f"[WARNING] Auto firewall rule insertion failed: {e}")
+            logger.warning(f"Auto firewall rule insertion failed: {e}")
