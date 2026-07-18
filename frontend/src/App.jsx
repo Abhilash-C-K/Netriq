@@ -20,7 +20,7 @@ function ToastCard({ toast, onDismiss }) {
   useEffect(() => {
     const timer = setTimeout(() => {
       onDismiss(toast.id);
-    }, 5000);
+    }, 4000);
     return () => clearTimeout(timer);
   }, [toast.id, onDismiss]);
 
@@ -28,34 +28,34 @@ function ToastCard({ toast, onDismiss }) {
     <div
       onClick={() => onDismiss(toast.id)}
       style={{
-        background: "rgba(17, 28, 48, 0.95)",
+        background: "rgba(17, 28, 48, 0.97)",
         backdropFilter: "blur(16px)",
         border: "1px solid rgba(239, 68, 68, 0.5)",
         borderLeft: "4px solid var(--accent-red)",
         borderRadius: 10,
-        padding: "16px",
+        padding: "12px 16px",
         color: "#fff",
         boxShadow: "0 12px 40px rgba(0, 0, 0, 0.6), 0 0 15px rgba(239, 68, 68, 0.25)",
         display: "flex",
         flexDirection: "column",
-        gap: 6,
+        gap: 4,
         cursor: "pointer",
-        width: 320,
+        width: 260,
         pointerEvents: "auto",
         animation: "slideIn 0.3s ease-out",
         transition: "opacity 0.25s ease"
       }}
     >
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-        <span style={{ fontWeight: 800, fontSize: 12, color: "var(--accent-red)", letterSpacing: "0.06em" }}>
-          🚨 New {toast.severity} Attack
+        <span style={{ fontWeight: 800, fontSize: 11, color: "var(--accent-red)", letterSpacing: "0.06em" }}>
+          🚨 {toast.severity} Attack
         </span>
         <span style={{ fontSize: 11, color: "var(--text-muted)", fontWeight: 700 }}>✕</span>
       </div>
-      <p style={{ fontSize: 14, fontWeight: 700, margin: "2px 0", fontFamily: "monospace", color: "#fff" }}>
+      <p style={{ fontSize: 13, fontWeight: 700, margin: "2px 0", fontFamily: "monospace", color: "#fff" }}>
         {toast.source_ip}
       </p>
-      <p style={{ fontSize: 12, color: "var(--text-secondary)", margin: 0, fontWeight: 500 }}>
+      <p style={{ fontSize: 11, color: "var(--text-secondary)", margin: 0, fontWeight: 500 }}>
         Type: <span style={{ color: "var(--accent-cyan)", fontWeight: 600 }}>{toast.attack_type}</span>
       </p>
     </div>
@@ -361,8 +361,14 @@ function App() {
       ws.onmessage = (event) => {
         try {
           const msg = JSON.parse(event.data);
-          
-          setRefreshTrigger((prev) => prev + 1);
+
+          // Only trigger a dashboard refresh for actual saved threats.
+          // live_stats messages fire every second and must NOT trigger refreshes
+          // or they will continuously destroy/recreate useEffect intervals in every
+          // child component, causing the "no details" blank-screen issue.
+          if (msg.type !== "live_stats" && msg.type !== "action_update") {
+            setRefreshTrigger((prev) => prev + 1);
+          }
 
           if (msg.prediction?.toLowerCase() === "attack") {
             const newToast = {
@@ -373,7 +379,7 @@ function App() {
               action: msg.action || "Blocked",
               timestamp: msg.timestamp
             };
-            setToasts((prev) => [newToast, ...prev].slice(0, 5));
+            setToasts((prev) => [newToast, ...prev].slice(0, 3));
           }
         } catch (err) {
           console.error("Error parsing WebSocket message:", err);
@@ -410,7 +416,7 @@ function App() {
   const hasAccess = (view) => {
     if (userRole === "Admin") return true;
     if (userRole === "SOC Analyst") {
-      return ["Dashboard", "History", "Analytics", "Reports", "Incidents", "AI Performance"].includes(view);
+      return ["Dashboard", "History", "Analytics", "Reports", "Incidents", "AI Performance", "Monitoring"].includes(view);
     }
     if (userRole === "Viewer") {
       return ["Dashboard", "History", "Analytics", "Incidents", "AI Performance"].includes(view);
@@ -476,19 +482,39 @@ function App() {
         </main>
       </div>
 
-      {/* Floating real-time alert toast container */}
+      {/* Floating real-time alert toast container — bottom-right, never blocks controls */}
       <div
         style={{
           position: "fixed",
-          top: 70,
+          bottom: 24,
           right: 24,
           display: "flex",
-          flexDirection: "column",
-          gap: 12,
+          flexDirection: "column-reverse",
+          gap: 10,
           zIndex: 1000,
           pointerEvents: "none"
         }}
       >
+        {toasts.length > 1 && (
+          <button
+            onClick={() => setToasts([])}
+            style={{
+              pointerEvents: "auto",
+              background: "rgba(17, 28, 48, 0.95)",
+              border: "1px solid rgba(239, 68, 68, 0.4)",
+              color: "var(--accent-red)",
+              fontSize: 11,
+              fontWeight: 700,
+              borderRadius: 6,
+              padding: "5px 12px",
+              cursor: "pointer",
+              width: 260,
+              textAlign: "center"
+            }}
+          >
+            ✕ Dismiss All ({toasts.length})
+          </button>
+        )}
         {toasts.map((toast) => (
           <ToastCard key={toast.id} toast={toast} onDismiss={removeToast} />
         ))}

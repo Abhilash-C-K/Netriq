@@ -27,9 +27,9 @@ function Dashboard({ refreshTrigger, setActiveView }) {
         });
     };
     load();
-    const iv = setInterval(load, 3000);
+    const iv = setInterval(load, 10000); // poll every 10s — stable
     return () => { mounted = false; clearInterval(iv); };
-  }, [refreshTrigger]);
+  }, []); // run once
 
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>

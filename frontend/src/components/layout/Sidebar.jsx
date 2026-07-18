@@ -50,6 +50,7 @@ function Sidebar({ active, setActive, hasNewReport, setHasNewReport, user, onLog
   ];
 
   if (role === "Admin" || role === "SOC Analyst") {
+    navItems.push({ icon: "📡", label: "Monitoring", badge: null });
     navItems.push({ icon: "📊", label: "Reports", badge: "report" });
   }
 

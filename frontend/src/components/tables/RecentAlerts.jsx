@@ -35,9 +35,9 @@ export default function RecentAlerts({ refreshTrigger, onViewAll }) {
     };
 
     load();
-    const iv = setInterval(load, 3000);
+    const iv = setInterval(load, 5000); // stable 5s poll — not reset by WS messages
     return () => { mounted = false; clearInterval(iv); };
-  }, [refreshTrigger]);
+  }, []); // run once
 
   const display = results.slice(0, 8);
 

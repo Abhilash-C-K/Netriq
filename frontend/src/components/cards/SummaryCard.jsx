@@ -98,9 +98,9 @@ export default function SummaryCards({ refreshTrigger }) {
     };
 
     load();
-    const iv = setInterval(load, 3000);   // poll every 3s
+    const iv = setInterval(load, 5000);   // poll every 5s — stable, not reset by WS messages
     return () => { mounted = false; clearInterval(iv); };
-  }, [refreshTrigger]);
+  }, []);  // run once — WebSocket refreshTrigger is no longer needed here
 
   return (
     <>

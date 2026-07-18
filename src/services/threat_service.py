@@ -7,6 +7,11 @@ from datetime import datetime
 from src.database.database import threat_collection, incident_collection
 from src.websocket.manager import broadcast_threat
 
+# Per-source-IP rate limiter: prevent the same IP flooding the DB.
+# Stores {source_ip: last_saved_timestamp}
+_ip_last_saved: dict = {}
+_RATE_LIMIT_SECONDS = 60  # Save at most once per source IP per 60 seconds
+
 
 def save_threat(record):
     if threat_collection is None:
@@ -19,21 +24,16 @@ def save_threat(record):
     destination_port = record.get("destination_port")
     original_timestamp = record.get("original_timestamp")
 
-    if original_timestamp:
-        existing = threat_collection.find_one({
-            "source_ip": source_ip,
-            "destination_ip": destination_ip,
-            "protocol": protocol,
-            "source_port": source_port,
-            "destination_port": destination_port,
-            "original_timestamp": original_timestamp
-        })
-        if existing:
-            # Duplicate record already exists, skip insertion
-            return
+    # Rate limit: skip if same source IP was saved within the rate-limit window.
+    # This prevents simulated or real high-frequency single-IP floods.
+    now = datetime.utcnow()
+    last_saved = _ip_last_saved.get(source_ip)
+    if last_saved and (now - last_saved).total_seconds() < _RATE_LIMIT_SECONDS:
+        return
+    _ip_last_saved[source_ip] = now
 
     document = {
-        "timestamp": datetime.utcnow(),
+        "timestamp": now,
         "original_timestamp": original_timestamp,
         "source_ip": source_ip,
         "destination_ip": destination_ip,

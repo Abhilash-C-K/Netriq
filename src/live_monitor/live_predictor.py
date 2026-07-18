@@ -4,6 +4,7 @@ Live Monitor - Live Predictor Pipeline
 """
 
 import subprocess
+from datetime import datetime
 import pandas as pd
 from src.ai.model_manager import ModelManager
 from src.ai.predictor import Predictor
@@ -13,6 +14,7 @@ from src.services.threat_service import save_threat
 from src.websocket.manager import broadcast_threat
 from src.config import MODEL_NAME
 from src.config_store import QUARANTINED_IPS
+from src.config_store import SETTINGS
 
 class LivePredictor:
     """
@@ -72,7 +74,9 @@ class LivePredictor:
             risk = self.risk_engine.calculate(prediction, confidence)
             decision = self.decision_engine.decide(risk)
 
-            # Map fields matching prediction record structure
+            # Map fields matching prediction record structure.
+            # Use live UTC time as timestamp so dedup check in save_threat
+            # never blocks real-time sniffed inserts (each flow is unique).
             record = {
                 "source_ip": source_ip,
                 "destination_ip": raw.get("Destination_IP"),
@@ -80,7 +84,7 @@ class LivePredictor:
                 "source_port": str(raw.get("Src_Port")),
                 "destination_port": str(raw.get("Dst_Port")),
                 "attack_type": "Threat Intel Blacklist" if reputation_flag else ("HTTP Flood" if is_attack else "None"),
-                "original_timestamp": raw.get("Timestamp"),
+                "original_timestamp": datetime.utcnow().isoformat() + "Z",
                 "prediction": prediction,
                 "confidence": confidence,
                 "risk_score": risk["risk_score"],
