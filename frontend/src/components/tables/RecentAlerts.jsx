@@ -1,14 +1,7 @@
-import { useEffect, useState } from "react";
+﻿import { useEffect, useState } from "react";
 import API from "../../services/api";
-
-const SEVERITY_BADGE = {
-  Critical:      "badge-critical",
-  High:          "badge-high",
-  Medium:        "badge-medium",
-  Low:           "badge-low",
-  Informational: "badge-info",
-  None:          "badge-normal",
-};
+import { getDeviceName, getTrafficLabel, getSeverityLabel } from "../../utils/trafficLabel";
+import { getDataBadge } from "../../utils/dataBadge";
 
 export default function RecentAlerts({ refreshTrigger, onViewAll }) {
   const [results, setResults] = useState([]);
@@ -17,7 +10,6 @@ export default function RecentAlerts({ refreshTrigger, onViewAll }) {
 
   useEffect(() => {
     let mounted = true;
-
     const load = () => {
       API.get("/threats")
         .then((r) => {
@@ -28,32 +20,29 @@ export default function RecentAlerts({ refreshTrigger, onViewAll }) {
         })
         .catch((err) => {
           if (!mounted) return;
-          console.error("Predict error:", err?.response?.data || err.message);
-          setError(`Backend error: ${err?.response?.data?.detail || err.message}`);
+          setError("Backend error: " + (err?.response?.data?.detail || err.message));
           setLoading(false);
         });
     };
 
     load();
-    const iv = setInterval(load, 5000); // stable 5s poll — not reset by WS messages
+    const iv = setInterval(load, 5000);
     return () => { mounted = false; clearInterval(iv); };
-  }, []); // run once
+  }, []);
 
   const display = results.slice(0, 8);
 
   return (
-    <div className="card table-card">
+    <div className="card table-card" style={{ borderRadius: 16 }}>
       <div className="section-header">
         <div>
-          <p className="section-title">Recent Alerts</p>
-          <p className="section-sub">Live threat log · auto-refreshes every 3 seconds</p>
+          <p className="section-title">Recent Activity Logs</p>
+          <p className="section-sub">Human-readable log feed · data authenticity verified</p>
         </div>
-        <button className="see-all-btn" onClick={onViewAll}>See all →</button>
+        <button className="see-all-btn" onClick={onViewAll}>see all ↗</button>
       </div>
 
-      {loading && (
-        <p className="state-msg">Fetching threat data…</p>
-      )}
+      {loading && <p className="state-msg">Fetching network activity logs…</p>}
 
       {error && (
         <p className="state-msg" style={{ color: "var(--accent-red)", lineHeight: 1.6 }}>
@@ -62,7 +51,7 @@ export default function RecentAlerts({ refreshTrigger, onViewAll }) {
       )}
 
       {!loading && !error && display.length === 0 && (
-        <p className="state-msg">No threat records found in log.</p>
+        <p className="state-msg">No log records found.</p>
       )}
 
       {!loading && !error && display.length > 0 && (
@@ -70,28 +59,62 @@ export default function RecentAlerts({ refreshTrigger, onViewAll }) {
           <table className="data-table">
             <thead>
               <tr>
-                {["#", "Source IP", "Prediction", "Confidence", "Severity", "Decision"].map((h) => (
-                  <th key={h}>{h}</th>
-                ))}
+                <th style={{ width: 40 }}>#</th>
+                <th>Connected Device</th>
+                <th>Log Activity Type</th>
+                <th>Data Source Authenticity</th>
+                <th>Status / Significance</th>
               </tr>
             </thead>
             <tbody>
-              {display.map((row, i) => (
-                <tr key={i}>
-                  <td>{i + 1}</td>
-                  <td style={{ fontFamily: "monospace", fontSize: 12, color: "var(--text-primary)" }}>
-                    {row.source_ip || "—"}
-                  </td>
-                  <td style={{ color: "var(--text-primary)", fontWeight: 500 }}>{row.prediction}</td>
-                  <td style={{ color: row.confidence >= 80 ? "#10b981" : "#eab308" }}>{row.confidence}%</td>
-                  <td>
-                    <span className={`badge ${SEVERITY_BADGE[row.severity] ?? "badge-info"}`}>
-                      {row.severity}
-                    </span>
-                  </td>
-                  <td style={{ color: "var(--text-secondary)" }}>{row.decision}</td>
-                </tr>
-              ))}
+              {display.map((row, i) => {
+                const deviceName = getDeviceName(row.source_ip);
+                const trafficInfo = getTrafficLabel(row);
+                const sevInfo = getSeverityLabel(row.severity, row.prediction);
+                const badge = getDataBadge(row);
+
+                return (
+                  <tr key={i}>
+                    <td>{i + 1}</td>
+                    <td>
+                      <div style={{ display: "flex", flexDirection: "column" }}>
+                        <span style={{ fontWeight: 700, color: "#fff", fontSize: 12.5 }}>
+                          {deviceName}
+                        </span>
+                        <span style={{ fontFamily: "monospace", fontSize: 11, color: "var(--text-muted)", marginTop: 2 }}>
+                          {row.source_ip || "—"}
+                        </span>
+                      </div>
+                    </td>
+                    <td>
+                      <div style={{ display: "flex", flexDirection: "column" }}>
+                        <span style={{ fontSize: 12.5, fontWeight: 600, color: "#fff" }}>
+                          {trafficInfo.icon} {trafficInfo.title}
+                        </span>
+                        <span style={{ fontSize: 11, color: "var(--text-muted)", marginTop: 2 }}>
+                          {trafficInfo.description}
+                        </span>
+                      </div>
+                    </td>
+                    <td>
+                      <span style={{
+                        fontSize: 10, fontWeight: 800, padding: "3px 8px", borderRadius: 4,
+                        background: badge.bg, color: badge.color, border: `1px solid ${badge.border}`
+                      }}>
+                        {badge.label}
+                      </span>
+                    </td>
+                    <td>
+                      <span style={{
+                        fontSize: 11, fontWeight: 700, padding: "3px 8px", borderRadius: 4,
+                        background: sevInfo.bg, color: sevInfo.color, border: `1px solid ${sevInfo.color}35`
+                      }}>
+                        {sevInfo.icon} {sevInfo.text}
+                      </span>
+                    </td>
+                  </tr>
+                );
+              })}
             </tbody>
           </table>
         </div>

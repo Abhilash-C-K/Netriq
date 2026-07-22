@@ -1,17 +1,15 @@
 import { useEffect, useState } from "react";
 import API from "../../services/api";
-
-
+import { getDeviceName } from "../../utils/trafficLabel";
 
 export default function TopIPs({ refreshTrigger }) {
-  const [ips, setIPs] = useState([]);
+  const [ips, setIPS] = useState([]);
   const [loading, setLoading] = useState(true);
-
   useEffect(() => {
     const load = () => {
       API.get("/analytics/top-ips?limit=8")
         .then((r) => {
-          setIPs(r.data || []);
+          setIPS(r.data || []);
           setLoading(false);
         })
         .catch(() => setLoading(false));
@@ -27,27 +25,37 @@ export default function TopIPs({ refreshTrigger }) {
     <div className="card table-card">
       <div className="section-header">
         <div>
-          <p className="section-title">Top Source IPs</p>
-          <p className="section-sub">By connection count · from logs</p>
+          <p className="section-title">Top Connected Devices</p>
+          <p className="section-sub">By connection volume · identified devices</p>
         </div>
       </div>
 
-      {loading && <p className="state-msg">Loading…</p>}
+      {loading && <p className="state-msg">Loading devices—</p>}
 
       {!loading && ips.length === 0 && (
-        <p className="state-msg">No source IPs found in log data.</p>
+        <p className="state-msg">No connected devices found in logs.</p>
       )}
 
-      {ips.map((item, i) => (
-        <div key={item.ip} className="ip-row">
-          <span className="ip-rank">#{i + 1}</span>
-          <span className="ip-addr">{item.ip}</span>
-          <span className="ip-count">{item.count} conn</span>
-          <div className="ip-bar-mini">
-            <div className="ip-bar-fill" style={{ width: `${(item.count / max) * 100}%` }} />
+      {ips.map((item, i) => {
+        const deviceName = getDeviceName(item.ip);
+        return (
+          <div key={item.ip} className="ip-row">
+            <span className="ip-rank">#{i + 1}</span>
+            <div style={{ display: "flex", flexDirection: "column", flex: 1 }}>
+              <span style={{ fontWeight: 700, color: "#fff", fontSize: 12.5 }}>
+                {deviceName}
+              </span>
+              <span style={{ fontFamily: "monospace", fontSize: 11, color: "var(--text-muted)" }}>
+                {item.ip}
+              </span>
+            </div>
+            <span className="ip-count">{item.count} conns</span>
+            <div className="ip-bar-mini">
+              <div className="ip-bar-fill" style={{ width: `'{(item.count / max) * 100}%`}} />
+            </div>
           </div>
-        </div>
-      ))}
+        );
+      })}
     </div>
   );
 }

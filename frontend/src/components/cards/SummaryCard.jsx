@@ -2,10 +2,10 @@ import { useEffect, useState } from "react";
 import API from "../../services/api";
 
 const CARD_CONFIG = [
-  { key: "total_logs", label: "Total Logs",       icon: "📋", accentColor: "#3b7ef6", tag: "monitored"        },
-  { key: "attacks",    label: "Attacks",           icon: "⚔️", accentColor: "#ef4444", tag: "flagged"          },
-  { key: "normal",     label: "Normal Traffic",    icon: "✅", accentColor: "#10b981", tag: "clean"            },
-  { key: "critical",   label: "Critical Alerts",   icon: "🔥", accentColor: "#f97316", tag: "immediate action" },
+  { key: "total_logs", label: "Connections Monitored", icon: "📋", accentColor: "#3b7ef6", tag: "since last reset" },
+  { key: "attacks",    label: "High/Critical Flags",  icon: "⚔️", accentColor: "#ef4444", tag: "may include false positives" },
+  { key: "normal",     label: "Normal Traffic",       icon: "✅", accentColor: "#10b981", tag: "clean" },
+  { key: "critical",   label: "Critical Alerts",      icon: "🔥", accentColor: "#f97316", tag: "immediate action" },
 ];
 
 function SummaryCard({ label, icon, accentColor, value, tag, loading, error }) {
